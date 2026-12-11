@@ -72,10 +72,11 @@ function nextWord(refill = true) {
   $('frontDetail').lang = 'zh-Hant';
   $('backMeaning').textContent = current ? (isChinese() ? isSourcePrompt() ? `Vietnamese: ${current.meaning}${current.pinyin ? `\nPinyin: ${current.pinyin}` : ''}` : chineseAnswer(current) : isSourcePrompt() ? current.meaning : current.word) : 'Restart the session or choose another category.';
   $('backMeaning').lang = isSourcePrompt() ? (isChinese() ? 'vi' : 'en') : (isChinese() ? 'zh' : 'ko');
-  $('cardHint').textContent = !current ? 'Restart the session or choose another category.' : isStudy() ? 'Select Show answer to review the translation.' : isChinese() ? isSourcePrompt() ? 'Enter the Vietnamese meaning.' : 'Enter the Chinese word.' : isSourcePrompt() ? 'What does this mean in English?' : 'How do you say this in Korean?';
+  $('cardHint').hidden = Boolean(current) && !isStudy();
+  $('cardHint').textContent = current ? 'Select Show answer to review the translation.' : 'Restart the session or choose another category.';
   $('answerLabel').textContent = isChinese() ? isSourcePrompt() ? 'Enter the Vietnamese meaning' : 'Enter the Chinese word' : isSourcePrompt() ? 'Type the English meaning' : 'Type the Korean word or phrase';
   $('answer').lang = isSourcePrompt() ? (isChinese() ? 'vi' : 'en') : (isChinese() ? 'zh' : 'ko');
-  $('answerHelp').textContent = isChinese() ? 'Vietnamese answers ignore case but keep accents. Either Chinese form is accepted when listed. Leave the box empty to show the answer and count this question as incorrect.' : 'Use a listed meaning or alternative. Capitalization, extra spaces, and final punctuation are ignored. Leave the box empty to show the answer and count this question as incorrect.';
+  $('answerHelp').textContent = isChinese() ? 'Vietnamese ignores case and keeps accents. Either Chinese form is accepted. An empty answer counts as incorrect.' : 'Capitalization, extra spaces, and final punctuation are ignored. An empty answer counts as incorrect.';
   $('shortcuts').textContent = isStudy() ? 'Space: flip • 1: practice again • 2: remembered • R: listen' : 'Press Enter to check your answer, then Enter for the next word.';
   updateStats();
   if (current && !isStudy() && !$('vocabularyDialog').open) $('answer').focus();
@@ -162,7 +163,7 @@ function updateStats() {
   $('accuracy').textContent = `${pct}%`;
   $('progressBar').style.width = `${pct}%`;
   $('accuracyBar').setAttribute('aria-valuenow', pct);
-  $('cardCount').textContent = `${deck.length} words in this category selection · Session totals cover both practice modes.`;
+  $('cardCount').textContent = `${deck.length} words in selection`;
   $('studyProgress').textContent = `Remembered: ${learnedCount} / ${deck.length} · Remaining: ${queue.length + (current ? 1 : 0)}. Flashcard ratings do not affect practice scores.`;
 }
 

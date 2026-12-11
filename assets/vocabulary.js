@@ -56,6 +56,33 @@ function beginEdit(entry = null) {
   $('entryForm').elements.namedItem('word').focus();
 }
 
+async function copyWord(word, button) {
+  try {
+    if (location.protocol === 'file:' || !navigator.clipboard) {
+      const selection = document.createElement('textarea');
+      selection.value = word;
+      selection.readOnly = true;
+      selection.className = 'copy-selection';
+      $('vocabularyDialog').append(selection);
+      try {
+        selection.select();
+        if (!document.execCommand('copy')) throw new Error('Copy unavailable');
+      } finally {
+        selection.remove();
+        button.focus({ preventScroll: true });
+      }
+    } else {
+      await navigator.clipboard.writeText(word);
+    }
+    button.textContent = 'Copied';
+    $('copyStatus').textContent = `Copied ${word}.`;
+    setTimeout(() => { if (button.textContent === 'Copied') button.textContent = 'Copy'; }, 1800);
+  } catch {
+    button.textContent = 'Retry copy';
+    $('copyStatus').textContent = 'Could not copy the word.';
+  }
+}
+
 function renderVocabulary() {
   const wordList = $('wordList');
   const language = source.language === 'zh' ? 'zh-Hans' : 'ko';
@@ -82,8 +109,16 @@ function renderVocabulary() {
     edit.textContent = 'Edit';
     edit.setAttribute('aria-label', `Edit ${entry.word}`);
     edit.addEventListener('click', () => beginEdit(entry));
+    const copy = document.createElement('button');
+    copy.type = 'button';
+    copy.textContent = 'Copy';
+    copy.setAttribute('aria-label', `Copy ${entry.word}`);
+    copy.addEventListener('click', () => copyWord(entry.word, copy));
+    const actions = document.createElement('div');
+    actions.className = 'word-actions';
+    actions.append(copy, edit);
     details.append(word, meaning, metadata, example);
-    row.append(details, edit);
+    row.append(details, actions);
     wordList.append(row);
   }
 }

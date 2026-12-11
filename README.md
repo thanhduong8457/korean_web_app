@@ -16,7 +16,7 @@ Use a UTF-8 CSV with at least one usable entry. Practice skips blank, malformed,
 
 Choose **System**, **Light**, or **Dark** from the **Theme** menu. Examples appear with revealed answers and in **Show all words** when the CSV provides them.
 
-After loading a CSV, select **Show all words** to see the entire deck. Use **Edit** beside a word or **Add word**, then select **Save entry**. A file opened from **Project CSV** is saved in place. For a file opened with **Load vocabulary CSV**, use **Download CSV** to keep your changes. Both save paths preserve existing columns and practice data and append any newly used optional columns.
+After loading a CSV, select **Show all words** to see the entire deck. Select **Copy** beside an entry to copy its word. Use **Edit** beside a word or **Add word**, then select **Save entry**. A file opened from **Project CSV** is saved in place. For a file opened with **Load vocabulary CSV**, use **Download CSV** to keep your changes. Both save paths preserve existing columns and practice data and append any newly used optional columns.
 
 Choose a direction and optionally filter by category. Press Enter to check an answer, then Enter again to advance. An empty answer reveals the solution and counts as incorrect. Switching modes preserves session scores; loading another CSV or selecting **Restart session** clears them. Flashcard review, pronunciation, and remembered/practice-again ratings remain available.
 
