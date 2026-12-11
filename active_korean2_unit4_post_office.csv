@@ -1,0 +1,37 @@
+﻿Category,Korean,English,EnKo_Attempts,EnKo_Accuracy,KoEn_Attempts,KoEn_Accuracy,EnKo_Forgot,KoEn_Forgot,Example_Korean,Example_English
+Post Office,우체국,post office,0,0,0,0,,,내일 우체국에 갈 거예요.,I'm going to the post office tomorrow.
+Post Office,편지,letter,0,0,0,0,,,친구한테 편지를 보내요.,I send a letter to my friend.
+Post Office,소포,parcel,0,0,0,0,,,소포를 캐나다로 보낼 거예요.,I'm going to send a parcel to Canada.
+Post Office,엽서,postcard,0,0,0,0,,,여행지에서 엽서를 썼어요.,I wrote a postcard on my trip.
+Post Office,주소,address,0,0,0,0,,,주소를 봉투에 쓰세요.,Write the address on the envelope.
+Post Office,우표,stamp,0,0,0,0,,,우표를 붙여야 돼요.,You have to put on a stamp.
+Post Office,봉투,envelope,0,0,0,0,,,봉투 하나 주세요.,Please give me an envelope.
+Post Office,보내다,to send,0,0,0,0,,,부모님께 선물을 보냈어요.,I sent a gift to my parents.
+Post Office,받다,to receive,0,0,0,0,,,어제 소포를 받았어요.,I received a parcel yesterday.
+Post Office,쓰다,to write,0,0,0,0,,,편지를 쓰고 있어요.,I'm writing a letter.
+Post Office,국내,domestic,0,0,0,0,,,국내 소포는 빨라요.,Domestic parcels are fast.
+Post Office,국제,international,0,0,0,0,,,국제 우편은 비싸요.,International mail is expensive.
+Post Office,나라,country,0,0,0,0,,,어느 나라로 보내요?,Which country are you sending it to?
+Post Office,캐나다,Canada,0,0,0,0,,,캐나다로 편지를 보낼 거예요.,I'm going to send a letter to Canada.
+Post Office,기간,period (of time),0,0,0,0,,,배송 기간이 얼마나 돼요?,How long is the delivery period?
+Post Office,며칠,how many days / a few days,0,0,0,0,,,며칠 걸려요?,How many days does it take?
+Post Office,언제,when,0,0,0,0,,,언제 도착해요?,When will it arrive?
+Post Office,어디로,to where,0,0,0,0,,,이 소포를 어디로 보낼 거예요?,Where will you send this parcel?
+Post Office,어떻게,how,0,0,0,0,,,어떻게 보내고 싶으세요?,How would you like to send it?
+Post Office,비용,cost,0,0,0,0,,,비용이 얼마예요?,How much does it cost?
+Post Office,빠르다,to be fast,0,0,0,0,,,비행기로 보내면 빨라요.,"If you send it by air, it's fast."
+Post Office,느리다,to be slow,0,0,0,0,,,배로 보내면 느려요.,"If you send it by ship, it's slow."
+Post Office,택배,parcel delivery service,0,0,0,0,,,택배로 보내 주세요.,Please send it by courier.
+Post Office,상자,box,0,0,0,0,,,상자에 책을 넣었어요.,I put the books in a box.
+Post Office,무게,weight,0,0,0,0,,,소포 무게가 얼마나 돼요?,How much does the parcel weigh?
+Post Office,선물,gift,0,0,0,0,,,친구한테 생일 선물을 보낼 거예요.,I'll send my friend a birthday gift.
+Post Office,항공,air (mail),0,0,0,0,,,항공으로 보내면 빨라요.,It's fast if you send it by air.
+Post Office,배편,sea mail,0,0,0,0,,,배편으로 보내면 싸요.,It's cheap if you send it by sea.
+Post Office,요금,fee / charge,0,0,0,0,,,요금이 얼마예요?,How much is the fee?
+Post Office,도착하다,to arrive,0,0,0,0,,,언제 도착해요?,When will it arrive?
+Post Office,걸리다,to take (time),0,0,0,0,,,캐나다까지 일주일쯤 걸려요.,It takes about a week to Canada.
+Post Office,우편번호,postal code,0,0,0,0,,,우편번호를 쓰세요.,Write the postal code.
+Post Office,전화번호,phone number,0,0,0,0,,,받는 사람 전화번호를 쓰세요.,Write the recipient's phone number.
+Post Office,받는 사람,recipient,0,0,0,0,,,받는 사람 이름을 쓰세요.,Write the recipient's name.
+Post Office,보내는 사람,sender,0,0,0,0,,,보내는 사람 주소도 쓰세요.,Write the sender's address too.
+Post Office,부치다,to mail,0,0,0,0,,,어제 소포를 부쳤어요.,I mailed a parcel yesterday.
