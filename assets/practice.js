@@ -65,6 +65,9 @@ function nextWord(refill = true) {
   $('flip').textContent = 'Show answer';
   $('audio').disabled = !current || !('speechSynthesis' in window);
   $('audio').hidden = !isSourcePrompt() && !isStudy();
+  $('copyCard').disabled = !current;
+  $('copyCard').textContent = 'Copy';
+  $('cardCopyStatus').textContent = '';
   $('cardCategory').textContent = current ? current.cat : 'Complete';
   $('frontWord').textContent = current ? (isSourcePrompt() ? current.word : current.meaning) : 'All cards remembered!';
   $('frontWord').lang = isSourcePrompt() ? (isChinese() ? 'zh-Hans' : 'ko') : (isChinese() ? 'vi' : 'en');
@@ -232,6 +235,9 @@ $('flip').addEventListener('click', flipCard);
 $('hard').addEventListener('click', () => markCard(false));
 $('easy').addEventListener('click', () => markCard(true));
 $('audio').addEventListener('click', speakCurrent);
+$('copyCard').addEventListener('click', event => {
+  copyWord($('frontWord').textContent, event.currentTarget, $('cardCopyStatus'));
+});
 $('card').addEventListener('click', event => { if (!event.target.closest('button')) flipCard(); });
 window.addEventListener('keydown', event => {
   if (!isStudy() || $('vocabularyDialog').open || event.isComposing || event.ctrlKey || event.metaKey || event.altKey || /^(INPUT|SELECT|TEXTAREA)$/.test(event.target.tagName)) return;

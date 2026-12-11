@@ -56,14 +56,14 @@ function beginEdit(entry = null) {
   $('entryForm').elements.namedItem('word').focus();
 }
 
-async function copyWord(word, button) {
+async function copyWord(word, button, status = $('copyStatus')) {
   try {
     if (location.protocol === 'file:' || !navigator.clipboard) {
       const selection = document.createElement('textarea');
       selection.value = word;
       selection.readOnly = true;
       selection.className = 'copy-selection';
-      $('vocabularyDialog').append(selection);
+      (button.closest('dialog') ?? document.body).append(selection);
       try {
         selection.select();
         if (!document.execCommand('copy')) throw new Error('Copy unavailable');
@@ -75,11 +75,11 @@ async function copyWord(word, button) {
       await navigator.clipboard.writeText(word);
     }
     button.textContent = 'Copied';
-    $('copyStatus').textContent = `Copied ${word}.`;
+    status.textContent = `Copied ${word}.`;
     setTimeout(() => { if (button.textContent === 'Copied') button.textContent = 'Copy'; }, 1800);
   } catch {
     button.textContent = 'Retry copy';
-    $('copyStatus').textContent = 'Could not copy the word.';
+    status.textContent = 'Could not copy the word.';
   }
 }
 

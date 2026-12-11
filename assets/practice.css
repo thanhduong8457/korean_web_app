@@ -127,10 +127,15 @@ select:focus, button:hover { border-color: var(--primary); }
   text-transform: uppercase;
   font-weight: 600;
 }
-.audio-btn {
+.card-tools {
   position: absolute;
   top: 6px;
   right: 8px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.audio-btn {
   background: none;
   border: none;
   font-size: 20px;
@@ -193,6 +198,7 @@ h1 { font-size: 26px; }
 .controls select { max-width: 100%; }
 .stats { flex-wrap: wrap; gap: 10px; line-height: 1.6; }
 .category-badge { max-width: calc(100% - 85px); text-align: left; }
+.front .category-badge { max-width: calc(100% - 175px); }
 .word-primary, .word-meaning { font-size: clamp(2rem, 6vw, 3.25rem); }
 .word-sub, .word-meaning, .feedback { white-space: pre-line; }
 .hint, .shortcuts { color: var(--text-sub); line-height: 1.6; }

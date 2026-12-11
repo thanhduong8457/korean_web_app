@@ -65,7 +65,10 @@
     <div class="card" id="card">
       <div class="card-face front" id="frontFace">
         <span class="category-badge" id="cardCategory">Vocabulary</span>
-        <button class="audio-btn" id="audio" title="Listen to pronunciation" aria-label="Listen to pronunciation" disabled>🔊</button>
+        <div class="card-tools">
+          <button id="copyCard" type="button" disabled>Copy</button>
+          <button class="audio-btn" id="audio" type="button" title="Listen to pronunciation" aria-label="Listen to pronunciation" disabled>🔊</button>
+        </div>
         <div class="word-primary" id="frontWord">Ready to learn?</div>
         <div class="word-sub" id="frontDetail"></div>
         <div class="hint" id="cardHint">Select Load vocabulary CSV and choose your database to begin.</div>
@@ -78,6 +81,7 @@
       </div>
     </div>
   </main>
+  <p class="copy-status" id="cardCopyStatus" role="status"></p>
 
   <form class="practice-panel" id="answerForm">
     <label for="answer" id="answerLabel">Type the English meaning</label>
