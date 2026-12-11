@@ -2,12 +2,12 @@
 
 ## Project Structure
 
-- `language_practice.html` contains the interface, styles, CSV parser, quiz, and flashcard logic in a single page.
+- `language_practice.html` contains the interface markup. `assets/practice.css` defines the layout and themes. `assets/csv.js` handles CSV data, `assets/practice.js` runs practice sessions, and `assets/vocabulary.js` handles imports, the editor, and theme selection.
 - Root-level CSV files supply vocabulary. Use `unit8_locations.csv` for a Korean example and `chinese_vocabulary.csv` for a Chinese example. `new_word.md` records the original Chinese vocabulary, and `README.md` explains how to use the app.
 
 ## Local Development
 
-Open `language_practice.html` directly in a browser and choose **Load vocabulary CSV**. The page runs without a build or dependency install. To serve it locally, run `python3 -m http.server 8000 --bind 127.0.0.1` from the repository root and open `http://127.0.0.1:8000/language_practice.html`.
+Run `python3 serve.py` from the repository root and open `http://127.0.0.1:8000/language_practice.html`. Choose a **Project CSV** to save edits directly to that file. Opening `language_practice.html` directly also supports file-picker imports and downloads. The page runs without a build or dependency install.
 
 ## Coding Style and Vocabulary Files
 
@@ -17,7 +17,7 @@ Use descriptive dataset names such as `unit8_locations.csv`. Korean imports requ
 
 ## Manual Testing
 
-The repository has no automated test suite or coverage threshold. For app changes, load a Korean and a Chinese dataset and verify both answer directions, category filtering, and flashcard review. Check that a successful import resets scores and that a rejected file preserves the active session. For CSV changes, load the edited file and confirm the expected entry count and category labels.
+Run `node tests/csv.test.cjs` for CSV round-trip checks. For app changes, load a Korean and a Chinese dataset and verify both answer directions, category filtering, and flashcard review. Check that a successful import resets scores and that a rejected file preserves the active session. For CSV changes, load the edited file and confirm the expected entry count and category labels.
 
 ## Commits and Pull Requests
 
