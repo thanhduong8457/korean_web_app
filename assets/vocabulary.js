@@ -100,7 +100,7 @@ function renderVocabulary() {
     meaning.lang = language === 'ko' ? 'en' : 'vi';
     const metadata = document.createElement('p');
     metadata.className = 'status';
-    metadata.textContent = [entry.cat, entry.traditional, entry.pinyin].filter(Boolean).join(' · ');
+    metadata.textContent = [entry.cat, hanjaLabel(entry), entry.traditional, entry.pinyin].filter(Boolean).join(' · ');
     const example = document.createElement('div');
     example.className = 'example';
     showExample(example, entry);

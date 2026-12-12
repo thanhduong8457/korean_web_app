@@ -47,7 +47,7 @@ function readVocabulary(text) {
   const language = names.includes(chineseWord.toLowerCase()) && names.includes('vietnamese') ? 'zh' : 'ko';
   const fields = language === 'zh'
     ? { word: chineseWord, meaning: 'Vietnamese', cat: 'Category', traditional: 'Traditional', pinyin: 'Pinyin', example: 'Example' }
-    : { word: 'Korean', meaning: 'English', cat: 'Category', example: names.includes('example_korean') || !names.includes('example') ? 'Example_Korean' : 'Example', exampleTranslation: 'Example_English' };
+    : { word: 'Korean', meaning: 'English', hanja: 'Hanja', cat: 'Category', example: names.includes('example_korean') || !names.includes('example') ? 'Example_Korean' : 'Example', exampleTranslation: 'Example_English' };
   const indexes = Object.fromEntries(Object.entries(fields).map(([key, name]) => [key, names.indexOf(name.toLowerCase())]));
   if (indexes.word < 0 || indexes.meaning < 0) {
     throw new Error('The CSV needs Korean and English columns, or Simplified (or Chinese) and Vietnamese columns.');

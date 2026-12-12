@@ -71,10 +71,14 @@ function nextWord(refill = true) {
   $('cardCategory').textContent = current ? current.cat : 'Complete';
   $('frontWord').textContent = current ? (isSourcePrompt() ? current.word : current.meaning) : 'All cards remembered!';
   $('frontWord').lang = isSourcePrompt() ? (isChinese() ? 'zh-Hans' : 'ko') : (isChinese() ? 'vi' : 'en');
-  $('frontDetail').textContent = current && isChinese() && isSourcePrompt() && current.traditional && current.traditional !== current.word ? `Traditional: ${current.traditional}` : '';
-  $('frontDetail').lang = 'zh-Hant';
+  const traditional = current?.traditional;
+  const frontDetail = traditional && traditional !== current.word ? `Traditional: ${traditional}` : hanjaLabel(current);
+  $('frontDetail').textContent = isSourcePrompt() ? frontDetail : '';
+  $('frontDetail').lang = isChinese() ? 'zh-Hant' : 'ko';
   $('backMeaning').textContent = current ? (isChinese() ? isSourcePrompt() ? `Vietnamese: ${current.meaning}${current.pinyin ? `\nPinyin: ${current.pinyin}` : ''}` : chineseAnswer(current) : isSourcePrompt() ? current.meaning : current.word) : 'Restart the session or choose another category.';
   $('backMeaning').lang = isSourcePrompt() ? (isChinese() ? 'vi' : 'en') : (isChinese() ? 'zh' : 'ko');
+  $('backHanja').textContent = hanjaLabel(current);
+  $('backHanja').hidden = !$('backHanja').textContent;
   $('cardHint').hidden = Boolean(current) && !isStudy();
   $('cardHint').textContent = current ? 'Select Show answer to review the translation.' : 'Restart the session or choose another category.';
   $('answerLabel').textContent = isChinese() ? isSourcePrompt() ? 'Enter the Vietnamese meaning' : 'Enter the Chinese word' : isSourcePrompt() ? 'Type the English meaning' : 'Type the Korean word or phrase';
@@ -83,6 +87,10 @@ function nextWord(refill = true) {
   $('shortcuts').textContent = isStudy() ? 'Space: flip • 1: practice again • 2: remembered • R: listen' : 'Press Enter to check your answer, then Enter for the next word.';
   updateStats();
   if (current && !isStudy() && !$('vocabularyDialog').open) $('answer').focus();
+}
+
+function hanjaLabel(item) {
+  return item?.hanja ? `Hanja: ${item.hanja}` : '';
 }
 
 function showExample(element, item) {
@@ -148,6 +156,7 @@ function checkAnswer(event) {
   $('feedback').textContent = isChinese()
     ? showAnswer ? revealed : `${match ? 'Correct!' : 'Incorrect.'}\n${revealed}`
     : showAnswer ? revealed : match ? `Correct! ${revealed}` : `Incorrect. Correct answer: ${revealed}`;
+  if (!isSourcePrompt() && current.hanja) $('feedback').append(`\n${hanjaLabel(current)}`);
   $('feedback').className = showAnswer ? 'feedback' : `feedback ${match ? 'correct' : 'incorrect'}`;
   showExample($('quizExample'), current);
   $('answer').disabled = true;

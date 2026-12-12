@@ -9,12 +9,14 @@ Included files:
 
 CSV headers determine the language:
 
-- Korean requires `Korean` and `English`. Optional columns include `Category`, `Example_Korean` (or `Example`), and `Example_English`.
+- Korean requires `Korean` and `English`. Optional columns include `Hanja`, `Category`, `Example_Korean` (or `Example`), and `Example_English`.
 - Chinese requires `Simplified` (or `Chinese`) and `Vietnamese`. Optional columns include `Traditional`, `Pinyin`, `Category`, and `Example`.
 
 Use a UTF-8 CSV with at least one usable entry. Practice skips blank, malformed, incomplete, and duplicate rows.
 
 Choose **System**, **Light**, or **Dark** from the **Theme** menu. Examples appear with revealed answers and in **Show all words** when the CSV provides them.
+
+Hanja appears with Korean prompts, revealed Korean answers, and entries in **Show all words**. Use the **Hanja** field in **Edit** or **Add word** to update it.
 
 After loading a CSV, select **Show all words** to see the entire deck. Select **Copy** beside an entry to copy its word. Use **Edit** beside a word or **Add word**, then select **Save entry**. A file opened from **Project CSV** is saved in place. For a file opened with **Load vocabulary CSV**, use **Download CSV** to keep your changes. Both save paths preserve existing columns and practice data and append any newly used optional columns.
 
