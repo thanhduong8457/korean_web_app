@@ -1,37 +1,37 @@
-﻿Category,Korean,English,EnKo_Attempts,EnKo_Accuracy,KoEn_Attempts,KoEn_Accuracy,EnKo_Forgot,KoEn_Forgot,Example_Korean,Example_English
-Reservations,예약,reservation,0,0,0,0,,,예약을 확인하고 싶어요.,I'd like to check my reservation.
-Reservations,예약하다,to reserve,0,0,0,0,,,호텔을 예약할 수 있어요?,Can I reserve a hotel?
-Reservations,표,ticket,0,0,0,0,,,기차 표를 샀어요.,I bought a train ticket.
-Reservations,비행기 표,airplane ticket,0,0,0,0,,,비행기 표를 예약할 수 있어요?,Can I reserve an airplane ticket?
-Reservations,호텔,hotel,0,0,0,0,,,호텔에서 이틀 동안 묵을 거예요.,I'll stay at the hotel for two days.
-Reservations,방,room,0,0,0,0,,,방이 하나 있는데요.,There is one room available...
-Reservations,싱글룸,single room,0,0,0,0,,,싱글룸 하나 예약하고 싶어요.,I'd like to book one single room.
-Reservations,더블룸,double room,0,0,0,0,,,더블룸은 얼마예요?,How much is a double room?
-Reservations,여행,trip,0,0,0,0,,,여행이 정말 재미있었어요.,The trip was really fun.
-Reservations,여행하다,to travel,0,0,0,0,,,일주일 동안 여행할 거예요.,I'm going to travel for one week.
-Reservations,출발하다,to depart,0,0,0,0,,,기차가 아홉 시에 출발해요.,The train departs at nine.
-Reservations,도착하다,to arrive,0,0,0,0,,,부산에 열두 시에 도착해요.,I arrive in Busan at twelve.
-Reservations,가능하다,to be possible,0,0,0,0,,,내일 예약이 가능해요?,Is a reservation possible tomorrow?
-Reservations,할인,discount,0,0,0,0,,,학생은 할인이 돼요.,Students get a discount.
-Reservations,환불,refund,0,0,0,0,,,표를 환불할 수 있어요?,Can I get a refund on the ticket?
-Reservations,며칠,how many days,0,0,0,0,,,며칠 동안 묵으실 거예요?,How many days will you stay?
-Reservations,동안,for / during,0,0,0,0,,,삼 일 동안 여행하고 싶어요.,I want to travel for three days.
-Reservations,부터,from,0,0,0,0,,,월요일부터 휴가예요.,My vacation starts Monday.
-Reservations,까지,until / to,0,0,0,0,,,월요일부터 금요일까지 일해요.,I work from Monday to Friday.
-Reservations,싶다,to want (-고 싶다),0,0,0,0,,,제주도에 가고 싶어요.,I want to go to Jeju Island.
-Reservations,-(으)ㄹ 수 있다,can / be able to,0,0,0,0,,,오늘 예약할 수 있어요.,I can make a reservation today.
-Reservations,시간,time,0,0,0,0,,,출발 시간이 언제예요?,What is the departure time?
-Reservations,박,night (of a stay),0,0,0,0,,,이 박 삼 일 동안 여행할 거예요.,"I'll travel for 3 days, 2 nights."
-Reservations,자리,seat / place,0,0,0,0,,,창가 자리 있어요?,Do you have a window seat?
-Reservations,좌석,seat,0,0,0,0,,,좌석을 예약하고 싶어요.,I'd like to reserve a seat.
-Reservations,창가,window side,0,0,0,0,,,창가 자리로 주세요.,"A window seat, please."
-Reservations,왕복,round trip,0,0,0,0,,,왕복 표 한 장 주세요.,"One round-trip ticket, please."
-Reservations,편도,one way,0,0,0,0,,,편도로 예약했어요.,I booked one way.
-Reservations,취소하다,to cancel,0,0,0,0,,,예약을 취소하고 싶어요.,I'd like to cancel my reservation.
-Reservations,변경하다,to change,0,0,0,0,,,날짜를 변경할 수 있어요?,Can I change the date?
-Reservations,확인하다,to confirm / check,0,0,0,0,,,예약을 확인해 주세요.,Please confirm my reservation.
-Reservations,여권,passport,0,0,0,0,,,여권을 보여 주세요.,Please show your passport.
-Reservations,장,counter for tickets/paper,0,0,0,0,,,표 두 장 주세요.,"Two tickets, please."
-Reservations,명,counter for people,0,0,0,0,,,두 명 예약할 수 있어요?,Can I book for two people?
-Reservations,묵다,to stay (at a hotel),0,0,0,0,,,호텔에서 삼 일 동안 묵을 거예요.,I'll stay at a hotel for three days.
-Reservations,제주도,Jeju Island,0,0,0,0,,,제주도에 가고 싶어요.,I want to go to Jeju Island.
+﻿Category,Korean,English,EnKo_Attempts,EnKo_Accuracy,KoEn_Attempts,KoEn_Accuracy,EnKo_Forgot,KoEn_Forgot,Example_Korean,Example_English,Hanja
+Reservations,예약,reservation,0,0,0,0,,,예약을 확인하고 싶어요.,I'd like to check my reservation.,豫約
+Reservations,예약하다,to reserve,0,0,0,0,,,호텔을 예약할 수 있어요?,Can I reserve a hotel?,豫約하다
+Reservations,표,ticket,0,0,0,0,,,기차 표를 샀어요.,I bought a train ticket.,票
+Reservations,비행기 표,airplane ticket,0,0,0,0,,,비행기 표를 예약할 수 있어요?,Can I reserve an airplane ticket?,飛行機 票
+Reservations,호텔,hotel,0,0,0,0,,,호텔에서 이틀 동안 묵을 거예요.,I'll stay at the hotel for two days.,
+Reservations,방,room,0,0,0,0,,,방이 하나 있는데요.,There is one room available...,房
+Reservations,싱글룸,single room,0,0,0,0,,,싱글룸 하나 예약하고 싶어요.,I'd like to book one single room.,
+Reservations,더블룸,double room,0,0,0,0,,,더블룸은 얼마예요?,How much is a double room?,
+Reservations,여행,trip,0,0,0,0,,,여행이 정말 재미있었어요.,The trip was really fun.,旅行
+Reservations,여행하다,to travel,0,0,0,0,,,일주일 동안 여행할 거예요.,I'm going to travel for one week.,旅行하다
+Reservations,출발하다,to depart,0,0,0,0,,,기차가 아홉 시에 출발해요.,The train departs at nine.,出發하다
+Reservations,도착하다,to arrive,0,0,0,0,,,부산에 열두 시에 도착해요.,I arrive in Busan at twelve.,到着하다
+Reservations,가능하다,to be possible,0,0,0,0,,,내일 예약이 가능해요?,Is a reservation possible tomorrow?,可能하다
+Reservations,할인,discount,0,0,0,0,,,학생은 할인이 돼요.,Students get a discount.,割引
+Reservations,환불,refund,0,0,0,0,,,표를 환불할 수 있어요?,Can I get a refund on the ticket?,還拂
+Reservations,며칠,how many days,0,0,0,0,,,며칠 동안 묵으실 거예요?,How many days will you stay?,
+Reservations,동안,for / during,0,0,0,0,,,삼 일 동안 여행하고 싶어요.,I want to travel for three days.,
+Reservations,부터,from,0,0,0,0,,,월요일부터 휴가예요.,My vacation starts Monday.,
+Reservations,까지,until / to,0,0,0,0,,,월요일부터 금요일까지 일해요.,I work from Monday to Friday.,
+Reservations,싶다,to want (-고 싶다),0,0,0,0,,,제주도에 가고 싶어요.,I want to go to Jeju Island.,
+Reservations,-(으)ㄹ 수 있다,can / be able to,0,0,0,0,,,오늘 예약할 수 있어요.,I can make a reservation today.,
+Reservations,시간,time,0,0,0,0,,,출발 시간이 언제예요?,What is the departure time?,時間
+Reservations,박,night (of a stay),0,0,0,0,,,이 박 삼 일 동안 여행할 거예요.,"I'll travel for 3 days, 2 nights.",泊
+Reservations,자리,seat / place,0,0,0,0,,,창가 자리 있어요?,Do you have a window seat?,
+Reservations,좌석,seat,0,0,0,0,,,좌석을 예약하고 싶어요.,I'd like to reserve a seat.,座席
+Reservations,창가,window side,0,0,0,0,,,창가 자리로 주세요.,"A window seat, please.",窓가
+Reservations,왕복,round trip,0,0,0,0,,,왕복 표 한 장 주세요.,"One round-trip ticket, please.",往復
+Reservations,편도,one way,0,0,0,0,,,편도로 예약했어요.,I booked one way.,片道
+Reservations,취소하다,to cancel,0,0,0,0,,,예약을 취소하고 싶어요.,I'd like to cancel my reservation.,取消하다
+Reservations,변경하다,to change,0,0,0,0,,,날짜를 변경할 수 있어요?,Can I change the date?,變更하다
+Reservations,확인하다,to confirm / check,0,0,0,0,,,예약을 확인해 주세요.,Please confirm my reservation.,確認하다
+Reservations,여권,passport,0,0,0,0,,,여권을 보여 주세요.,Please show your passport.,旅券
+Reservations,장,counter for tickets/paper,0,0,0,0,,,표 두 장 주세요.,"Two tickets, please.",張
+Reservations,명,counter for people,0,0,0,0,,,두 명 예약할 수 있어요?,Can I book for two people?,名
+Reservations,묵다,to stay (at a hotel),0,0,0,0,,,호텔에서 삼 일 동안 묵을 거예요.,I'll stay at a hotel for three days.,
+Reservations,제주도,Jeju Island,0,0,0,0,,,제주도에 가고 싶어요.,I want to go to Jeju Island.,濟州島

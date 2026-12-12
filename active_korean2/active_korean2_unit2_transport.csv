@@ -1,44 +1,44 @@
-﻿Category,Korean,English,EnKo_Attempts,EnKo_Accuracy,KoEn_Attempts,KoEn_Accuracy,EnKo_Forgot,KoEn_Forgot,Example_Korean,Example_English
-Transportation,지하철,subway,0,0,0,0,,,저는 지하철을 타고 학교에 가요.,I go to school by subway.
-Transportation,배,boat / ship,0,0,0,0,,,배를 타고 섬에 갔어요.,I went to the island by boat.
-Transportation,비행기,airplane,0,0,0,0,,,비행기를 타고 제주도에 가요.,I go to Jeju Island by plane.
-Transportation,택시,taxi,0,0,0,0,,,늦어서 택시를 탔어요.,"I was late, so I took a taxi."
-Transportation,버스,bus,0,0,0,0,,,학교 앞에서 버스를 타세요.,Take the bus in front of the school.
-Transportation,기차,train,0,0,0,0,,,기차를 타고 부산에 갈 거예요.,I'm going to Busan by train.
-Verbs,타다,to ride / take (a vehicle),0,0,0,0,,,영통역에서 지하철을 타요.,I get on the subway at Yeongtong Station.
-Transportation,호선,subway line,0,0,0,0,,,4호선을 타세요.,Take Line 4.
-Verbs,갈아타다,to transfer / change vehicles,0,0,0,0,,,시청역에서 2호선으로 갈아타세요.,Transfer to Line 2 at City Hall Station.
-Others,번,number / time(s),0,0,0,0,,,,
-Interrogatives,어떻게,how,0,0,0,0,,,학교에 어떻게 가요?,How do you get to school?
-Interrogatives,얼마나,how much / how long,0,0,0,0,,,집에서 학교까지 얼마나 걸려요?,How long does it take from home to school?
-Verbs,걷다,to walk,0,0,0,0,,,저는 매일 삼십 분 걸어요.,I walk 30 minutes every day.
-Others,같이,together,0,0,0,0,,,친구하고 같이 버스를 타요.,I take the bus together with a friend.
-Others,수영,swimming,0,0,0,0,,,주말에 수영을 하러 가요.,I go swimming on weekends.
-Others,여자,woman,0,0,0,0,,,,
-Verbs,듣다,to listen / hear,0,0,0,0,,,,
-Transportation,교통,transportation,0,0,0,0,,,서울은 교통이 편리해요.,Transportation in Seoul is convenient.
-Transportation,자전거,bicycle,0,0,0,0,,,주말에 자전거를 타요.,I ride a bicycle on weekends.
-Transportation,역,station,0,0,0,0,,,다음 역에서 내리세요.,Get off at the next station.
-Transportation,정류장,bus stop,0,0,0,0,,,정류장에서 버스를 기다려요.,I wait for the bus at the bus stop.
-Transportation,내리다,to get off,0,0,0,0,,,시청역에서 내리세요.,Get off at City Hall Station.
-Transportation,타고 가다,to go by (vehicle),0,0,0,0,,,버스를 타고 가요.,I go by bus.
-Transportation,타고 오다,to come by (vehicle),0,0,0,0,,,친구가 택시를 타고 왔어요.,My friend came by taxi.
-Transportation,어디,where,0,0,0,0,,,어디에서 내려요?,Where do you get off?
-Transportation,앞,front,0,0,0,0,,,은행 앞에서 만나요.,Let's meet in front of the bank.
-Transportation,근처,nearby,0,0,0,0,,,집 근처에 지하철역이 있어요.,There is a subway station near my house.
-Transportation,쭉,straight (ahead),0,0,0,0,,,쭉 가세요.,Go straight ahead.
-Transportation,왼쪽,left,0,0,0,0,,,왼쪽으로 가세요.,Go to the left.
-Transportation,오른쪽,right,0,0,0,0,,,편의점은 오른쪽에 있어요.,The convenience store is on the right.
-Transportation,걸리다,to take (time),0,0,0,0,,,집까지 삼십 분쯤 걸려요.,It takes about 30 minutes to get home.
-Transportation,걸어가다,to go on foot,0,0,0,0,,,집에서 학교까지 걸어가요.,I walk from home to school.
-Transportation,걸어서,on foot,0,0,0,0,,,학교까지 걸어서 십 분 걸려요.,It's a 10-minute walk to school.
-Transportation,함께,together,0,0,0,0,,,가족과 함께 기차를 탔어요.,I took the train with my family.
-Transportation,수영장,swimming pool,0,0,0,0,,,수영장까지 버스를 타고 가요.,I go to the pool by bus.
-Transportation,쯤,about / around,0,0,0,0,,,버스로 이십 분쯤 걸려요.,It takes about 20 minutes by bus.
-Transportation,출구,exit,0,0,0,0,,,3번 출구로 나오세요.,Come out of Exit 3.
-Transportation,공항,airport,0,0,0,0,,,공항까지 지하철을 타고 가요.,I go to the airport by subway.
-Transportation,길,road / way,0,0,0,0,,,길을 잃어버렸어요.,I got lost.
-Transportation,건너다,to cross,0,0,0,0,,,길을 건너세요.,Cross the street.
-Transportation,빨리,quickly,0,0,0,0,,,지하철이 버스보다 빨라요. 빨리 가요.,The subway is faster. Let's go quickly.
-Transportation,천천히,slowly,0,0,0,0,,,천천히 걸어가세요.,Walk slowly.
-Transportation,운전하다,to drive,0,0,0,0,,,아버지는 운전해서 회사에 가세요.,My father drives to work.
+﻿Category,Korean,English,EnKo_Attempts,EnKo_Accuracy,KoEn_Attempts,KoEn_Accuracy,EnKo_Forgot,KoEn_Forgot,Example_Korean,Example_English,Hanja
+Transportation,지하철,subway,0,0,0,0,,,저는 지하철을 타고 학교에 가요.,I go to school by subway.,地下鐵
+Transportation,배,boat / ship,0,0,0,0,,,배를 타고 섬에 갔어요.,I went to the island by boat.,
+Transportation,비행기,airplane,0,0,0,0,,,비행기를 타고 제주도에 가요.,I go to Jeju Island by plane.,飛行機
+Transportation,택시,taxi,0,0,0,0,,,늦어서 택시를 탔어요.,"I was late, so I took a taxi.",
+Transportation,버스,bus,0,0,0,0,,,학교 앞에서 버스를 타세요.,Take the bus in front of the school.,
+Transportation,기차,train,0,0,0,0,,,기차를 타고 부산에 갈 거예요.,I'm going to Busan by train.,汽車
+Verbs,타다,to ride / take (a vehicle),0,0,0,0,,,영통역에서 지하철을 타요.,I get on the subway at Yeongtong Station.,
+Transportation,호선,subway line,0,0,0,0,,,4호선을 타세요.,Take Line 4.,號線
+Verbs,갈아타다,to transfer / change vehicles,0,0,0,0,,,시청역에서 2호선으로 갈아타세요.,Transfer to Line 2 at City Hall Station.,
+Others,번,number / time(s),0,0,0,0,,,,,
+Interrogatives,어떻게,how,0,0,0,0,,,학교에 어떻게 가요?,How do you get to school?,
+Interrogatives,얼마나,how much / how long,0,0,0,0,,,집에서 학교까지 얼마나 걸려요?,How long does it take from home to school?,
+Verbs,걷다,to walk,0,0,0,0,,,저는 매일 삼십 분 걸어요.,I walk 30 minutes every day.,
+Others,같이,together,0,0,0,0,,,친구하고 같이 버스를 타요.,I take the bus together with a friend.,
+Others,수영,swimming,0,0,0,0,,,주말에 수영을 하러 가요.,I go swimming on weekends.,水泳
+Others,여자,woman,0,0,0,0,,,,,
+Verbs,듣다,to listen / hear,0,0,0,0,,,,,
+Transportation,교통,transportation,0,0,0,0,,,서울은 교통이 편리해요.,Transportation in Seoul is convenient.,交通
+Transportation,자전거,bicycle,0,0,0,0,,,주말에 자전거를 타요.,I ride a bicycle on weekends.,自轉車
+Transportation,역,station,0,0,0,0,,,다음 역에서 내리세요.,Get off at the next station.,驛
+Transportation,정류장,bus stop,0,0,0,0,,,정류장에서 버스를 기다려요.,I wait for the bus at the bus stop.,停留場
+Transportation,내리다,to get off,0,0,0,0,,,시청역에서 내리세요.,Get off at City Hall Station.,
+Transportation,타고 가다,to go by (vehicle),0,0,0,0,,,버스를 타고 가요.,I go by bus.,
+Transportation,타고 오다,to come by (vehicle),0,0,0,0,,,친구가 택시를 타고 왔어요.,My friend came by taxi.,
+Transportation,어디,where,0,0,0,0,,,어디에서 내려요?,Where do you get off?,
+Transportation,앞,front,0,0,0,0,,,은행 앞에서 만나요.,Let's meet in front of the bank.,
+Transportation,근처,nearby,0,0,0,0,,,집 근처에 지하철역이 있어요.,There is a subway station near my house.,
+Transportation,쭉,straight (ahead),0,0,0,0,,,쭉 가세요.,Go straight ahead.,
+Transportation,왼쪽,left,0,0,0,0,,,왼쪽으로 가세요.,Go to the left.,
+Transportation,오른쪽,right,0,0,0,0,,,편의점은 오른쪽에 있어요.,The convenience store is on the right.,
+Transportation,걸리다,to take (time),0,0,0,0,,,집까지 삼십 분쯤 걸려요.,It takes about 30 minutes to get home.,
+Transportation,걸어가다,to go on foot,0,0,0,0,,,집에서 학교까지 걸어가요.,I walk from home to school.,
+Transportation,걸어서,on foot,0,0,0,0,,,학교까지 걸어서 십 분 걸려요.,It's a 10-minute walk to school.,
+Transportation,함께,together,0,0,0,0,,,가족과 함께 기차를 탔어요.,I took the train with my family.,
+Transportation,수영장,swimming pool,0,0,0,0,,,수영장까지 버스를 타고 가요.,I go to the pool by bus.,水泳場
+Transportation,쯤,about / around,0,0,0,0,,,버스로 이십 분쯤 걸려요.,It takes about 20 minutes by bus.,
+Transportation,출구,exit,0,0,0,0,,,3번 출구로 나오세요.,Come out of Exit 3.,出口
+Transportation,공항,airport,0,0,0,0,,,공항까지 지하철을 타고 가요.,I go to the airport by subway.,空港
+Transportation,길,road / way,0,0,0,0,,,길을 잃어버렸어요.,I got lost.,
+Transportation,건너다,to cross,0,0,0,0,,,길을 건너세요.,Cross the street.,
+Transportation,빨리,quickly,0,0,0,0,,,지하철이 버스보다 빨라요. 빨리 가요.,The subway is faster. Let's go quickly.,
+Transportation,천천히,slowly,0,0,0,0,,,천천히 걸어가세요.,Walk slowly.,
+Transportation,운전하다,to drive,0,0,0,0,,,아버지는 운전해서 회사에 가세요.,My father drives to work.,運轉하다

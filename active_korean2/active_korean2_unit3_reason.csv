@@ -1,38 +1,38 @@
-﻿Category,Korean,English,EnKo_Attempts,EnKo_Accuracy,KoEn_Attempts,KoEn_Accuracy,EnKo_Forgot,KoEn_Forgot,Example_Korean,Example_English
-Reason,이유,reason,0,0,0,0,,,늦은 이유가 뭐예요?,What is the reason you were late?
-Reason,시간,time,0,0,0,0,,,오늘은 시간이 없어요.,I don't have time today.
-Reason,약속,appointment / plan,0,0,0,0,,,오늘 친구하고 약속이 있어요.,I have plans with a friend today.
-Reason,바쁘다,to be busy,0,0,0,0,,,바빠서 못 가요.,I can't go because I'm busy.
-Reason,아프다,to be sick / hurt,0,0,0,0,,,아파서 학교에 못 갔어요.,I couldn't go to school because I was sick.
-Reason,피곤하다,to be tired,0,0,0,0,,,피곤해서 일찍 잤어요.,"I was tired, so I slept early."
-Reason,재미있다,to be interesting / fun,0,0,0,0,,,한국어 공부는 재미있어요.,Studying Korean is fun.
-Reason,어렵다,to be difficult,0,0,0,0,,,한국어는 어렵지만 재미있어요.,Korean is difficult but interesting.
-Reason,쉽다,to be easy,0,0,0,0,,,이 문제는 쉬워요.,This question is easy.
-Reason,중국어,Chinese (language),0,0,0,0,,,저는 중국어를 못 해요.,I can't speak Chinese.
-Reason,프랑스어,French (language),0,0,0,0,,,프랑스어는 어려워요.,French is difficult.
-Reason,피아노,piano,0,0,0,0,,,저는 피아노를 못 쳐요.,I can't play the piano.
-Reason,기타,guitar,0,0,0,0,,,형은 기타를 잘 쳐요.,My older brother plays guitar well.
-Reason,태권도,taekwondo,0,0,0,0,,,주말에 태권도를 배워요.,I learn taekwondo on weekends.
-Reason,스키,skiing,0,0,0,0,,,겨울에 스키를 타요.,I go skiing in winter.
-Reason,운동,exercise,0,0,0,0,,,피곤해서 운동을 못 했어요.,"I was tired, so I couldn't exercise."
-Reason,하다,to do,0,0,0,0,,,저녁에 숙제를 해요.,I do homework in the evening.
-Reason,못,cannot,0,0,0,0,,,어제 학교에 못 갔어요.,I couldn't go to school yesterday.
-Reason,그래서,so / therefore,0,0,0,0,,,비가 왔어요. 그래서 집에 있었어요.,It rained. So I stayed home.
-Reason,하지만,but,0,0,0,0,,,한국어는 어려워요. 하지만 재미있어요.,Korean is hard. But it's fun.
-Reason,-거나,or (with verbs/adjectives),0,0,0,0,,,주말에 영화를 보거나 쉬어요.,On weekends I watch a movie or rest.
-Reason,-(이)나,or (with nouns),0,0,0,0,,,커피나 차를 마실까요?,Shall we drink coffee or tea?
-Reason,왜,why,0,0,0,0,,,왜 학교에 안 왔어요?,Why didn't you come to school?
-Reason,숙제,homework,0,0,0,0,,,숙제가 많아서 못 놀아요.,I can't play because I have a lot of homework.
-Reason,시험,exam,0,0,0,0,,,내일 시험이 있어서 공부해야 돼요.,"I have an exam tomorrow, so I have to study."
-Reason,일,work / job,0,0,0,0,,,일이 많아서 바빠요.,I'm busy because I have a lot of work.
-Reason,늦다,to be late,0,0,0,0,,,늦어서 미안해요.,Sorry I'm late.
-Reason,늦잠을 자다,to oversleep,0,0,0,0,,,늦잠을 자서 수업에 늦었어요.,"I overslept, so I was late for class."
-Reason,감기에 걸리다,to catch a cold,0,0,0,0,,,감기에 걸려서 못 갔어요.,I couldn't go because I caught a cold.
-Reason,노래,song / singing,0,0,0,0,,,저는 노래를 잘 못 해요.,I can't sing well.
-Reason,춤,dance,0,0,0,0,,,춤을 못 춰요.,I can't dance.
-Reason,수영,swimming,0,0,0,0,,,저는 수영을 못 해요.,I can't swim.
-Reason,운전,driving,0,0,0,0,,,저는 운전을 못 해요.,I can't drive.
-Reason,잘하다,to be good at,0,0,0,0,,,형은 요리를 잘해요.,My older brother cooks well.
-Reason,못하다,to be bad at / unable,0,0,0,0,,,저는 요리를 못해요.,I'm bad at cooking.
-Reason,다음에,next time,0,0,0,0,,,오늘은 바빠요. 다음에 만나요.,I'm busy today. Let's meet next time.
-Reason,미안하다,to be sorry,0,0,0,0,,,미안해요. 내일은 못 가요.,Sorry. I can't go tomorrow.
+﻿Category,Korean,English,EnKo_Attempts,EnKo_Accuracy,KoEn_Attempts,KoEn_Accuracy,EnKo_Forgot,KoEn_Forgot,Example_Korean,Example_English,Hanja
+Reason,이유,reason,0,0,0,0,,,늦은 이유가 뭐예요?,What is the reason you were late?,理由
+Reason,시간,time,0,0,0,0,,,오늘은 시간이 없어요.,I don't have time today.,時間
+Reason,약속,appointment / plan,0,0,0,0,,,오늘 친구하고 약속이 있어요.,I have plans with a friend today.,約束
+Reason,바쁘다,to be busy,0,0,0,0,,,바빠서 못 가요.,I can't go because I'm busy.,
+Reason,아프다,to be sick / hurt,0,0,0,0,,,아파서 학교에 못 갔어요.,I couldn't go to school because I was sick.,
+Reason,피곤하다,to be tired,0,0,0,0,,,피곤해서 일찍 잤어요.,"I was tired, so I slept early.",疲困하다
+Reason,재미있다,to be interesting / fun,0,0,0,0,,,한국어 공부는 재미있어요.,Studying Korean is fun.,
+Reason,어렵다,to be difficult,0,0,0,0,,,한국어는 어렵지만 재미있어요.,Korean is difficult but interesting.,
+Reason,쉽다,to be easy,0,0,0,0,,,이 문제는 쉬워요.,This question is easy.,
+Reason,중국어,Chinese (language),0,0,0,0,,,저는 중국어를 못 해요.,I can't speak Chinese.,中國語
+Reason,프랑스어,French (language),0,0,0,0,,,프랑스어는 어려워요.,French is difficult.,프랑스語
+Reason,피아노,piano,0,0,0,0,,,저는 피아노를 못 쳐요.,I can't play the piano.,
+Reason,기타,guitar,0,0,0,0,,,형은 기타를 잘 쳐요.,My older brother plays guitar well.,
+Reason,태권도,taekwondo,0,0,0,0,,,주말에 태권도를 배워요.,I learn taekwondo on weekends.,跆拳道
+Reason,스키,skiing,0,0,0,0,,,겨울에 스키를 타요.,I go skiing in winter.,
+Reason,운동,exercise,0,0,0,0,,,피곤해서 운동을 못 했어요.,"I was tired, so I couldn't exercise.",運動
+Reason,하다,to do,0,0,0,0,,,저녁에 숙제를 해요.,I do homework in the evening.,
+Reason,못,cannot,0,0,0,0,,,어제 학교에 못 갔어요.,I couldn't go to school yesterday.,
+Reason,그래서,so / therefore,0,0,0,0,,,비가 왔어요. 그래서 집에 있었어요.,It rained. So I stayed home.,
+Reason,하지만,but,0,0,0,0,,,한국어는 어려워요. 하지만 재미있어요.,Korean is hard. But it's fun.,
+Reason,-거나,or (with verbs/adjectives),0,0,0,0,,,주말에 영화를 보거나 쉬어요.,On weekends I watch a movie or rest.,
+Reason,-(이)나,or (with nouns),0,0,0,0,,,커피나 차를 마실까요?,Shall we drink coffee or tea?,
+Reason,왜,why,0,0,0,0,,,왜 학교에 안 왔어요?,Why didn't you come to school?,
+Reason,숙제,homework,0,0,0,0,,,숙제가 많아서 못 놀아요.,I can't play because I have a lot of homework.,宿題
+Reason,시험,exam,0,0,0,0,,,내일 시험이 있어서 공부해야 돼요.,"I have an exam tomorrow, so I have to study.",試驗
+Reason,일,work / job,0,0,0,0,,,일이 많아서 바빠요.,I'm busy because I have a lot of work.,
+Reason,늦다,to be late,0,0,0,0,,,늦어서 미안해요.,Sorry I'm late.,
+Reason,늦잠을 자다,to oversleep,0,0,0,0,,,늦잠을 자서 수업에 늦었어요.,"I overslept, so I was late for class.",
+Reason,감기에 걸리다,to catch a cold,0,0,0,0,,,감기에 걸려서 못 갔어요.,I couldn't go because I caught a cold.,感氣에 걸리다
+Reason,노래,song / singing,0,0,0,0,,,저는 노래를 잘 못 해요.,I can't sing well.,
+Reason,춤,dance,0,0,0,0,,,춤을 못 춰요.,I can't dance.,
+Reason,수영,swimming,0,0,0,0,,,저는 수영을 못 해요.,I can't swim.,水泳
+Reason,운전,driving,0,0,0,0,,,저는 운전을 못 해요.,I can't drive.,運轉
+Reason,잘하다,to be good at,0,0,0,0,,,형은 요리를 잘해요.,My older brother cooks well.,
+Reason,못하다,to be bad at / unable,0,0,0,0,,,저는 요리를 못해요.,I'm bad at cooking.,
+Reason,다음에,next time,0,0,0,0,,,오늘은 바빠요. 다음에 만나요.,I'm busy today. Let's meet next time.,
+Reason,미안하다,to be sorry,0,0,0,0,,,미안해요. 내일은 못 가요.,Sorry. I can't go tomorrow.,未安하다
