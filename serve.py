@@ -12,22 +12,27 @@ from threading import Lock
 from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parent
-STATIC_FILES = {
-    "/": ("language_practice.html", "text/html"),
-    "/language_practice.html": ("language_practice.html", "text/html"),
-    "/assets/practice.css": ("assets/practice.css", "text/css"),
-    "/assets/csv.js": ("assets/csv.js", "text/javascript"),
-    "/assets/practice.js": ("assets/practice.js", "text/javascript"),
-    "/assets/vocabulary.js": ("assets/vocabulary.js", "text/javascript"),
-}
+PAGE = "language_practice.html"
+ASSET_TYPES = {".css": "text/css", ".js": "text/javascript"}
 CSV_PREFIX = "/api/vocabulary/"
 WRITE_LOCK = Lock()
 
 
+def static_files():
+    """Map URL paths to the page and the scripts and styles in assets/."""
+    files = {"/": (ROOT / PAGE, "text/html"), f"/{PAGE}": (ROOT / PAGE, "text/html")}
+    for path in ROOT.glob("assets/*"):
+        if path.suffix in ASSET_TYPES:
+            files[f"/assets/{path.name}"] = (path, ASSET_TYPES[path.suffix])
+    return files
+
+
 def csv_files():
+    """Map relative paths to the CSVs in the root folder and its direct subfolders."""
     return {
-        path.name: path for path in ROOT.glob("*.csv")
-        if path.is_file() and not path.is_symlink()
+        path.relative_to(ROOT).as_posix(): path
+        for pattern in ("*.csv", "[!.]*/*.csv") for path in ROOT.glob(pattern)
+        if path.is_file() and not path.is_symlink() and not path.parent.is_symlink()
     }
 
 
@@ -68,9 +73,9 @@ class Handler(BaseHTTPRequestHandler):
             if path:
                 data = path.read_bytes()
                 self.send_data(data, "text/csv", version(data))
-            elif url_path in STATIC_FILES:
-                filename, content_type = STATIC_FILES[url_path]
-                self.send_data((ROOT / filename).read_bytes(), content_type)
+            elif url_path in (files := static_files()):
+                asset, content_type = files[url_path]
+                self.send_data(asset.read_bytes(), content_type)
             else:
                 self.send_error(HTTPStatus.NOT_FOUND)
         except OSError:
@@ -105,7 +110,7 @@ class Handler(BaseHTTPRequestHandler):
                 if self.headers.get("If-Match") != version(path.read_bytes()):
                     self.send_error(HTTPStatus.PRECONDITION_FAILED)
                     return
-                with tempfile.NamedTemporaryFile(dir=ROOT, delete=False) as temporary:
+                with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as temporary:
                     temp_path = Path(temporary.name)
                 try:
                     temp_path.write_bytes(data)

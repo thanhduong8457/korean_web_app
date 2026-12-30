@@ -1,44 +1,64 @@
 # Language Vocabulary Practice
 
-Open `language_practice.html` in a browser. Choose **Load vocabulary CSV** or use the file picker to select a Korean or Chinese CSV. No vocabulary loads automatically, and an invalid file leaves the current session in place. Loading a valid file starts a new session and sets the practice modes for that language.
+Practice Korean and Chinese vocabulary from CSV files. From the project folder, run:
 
-Included files:
+```sh
+python3 serve.py
+```
 
-- `unit8_locations.csv` contains Korean vocabulary. `unit11_transport.csv` includes example sentences and English translations.
-- `chinese_vocabulary.csv` contains the 20 Chinese entries from `new_word.md`.
+Then open http://127.0.0.1:8000/language_practice.html. The home screen lists every CSV in the project folder and its direct subfolders, grouped by folder. The app needs no dependency install or build.
 
-CSV headers determine the language:
+You can also open `language_practice.html` directly in a browser. In that case, use **Open a CSV file** to load a deck and **Download CSV** to keep your edits.
+
+## Using the app
+
+1. **Choose a deck.** A file that cannot be read shows an explanation and leaves you on the home screen.
+2. **Set up a round.** Pick a direction and, if you like, a category.
+3. **Practice.** A round goes through each selected word.
+   - **Write:** type the answer and press Enter to check it, then Enter again to continue. An empty answer reveals the solution and counts as missed.
+   - **Flashcards:** flip the card, then choose **Practice again** or **Got it**. Words marked **Practice again** return until you remember them. Shortcuts: Space flips, 1 is practice again, 2 is got it, R listens.
+4. **Review the results.** The score counts words you got right the first time. You can practice only the missed words or start a new round.
+
+Scores last for one round and are not saved. Leaving a round ends it.
+
+The deck page also lists its words. Search them, listen, copy, or select **Edit** or **Add word**. Decks opened from the home screen save straight to their CSV. If the file changed on disk in the meantime, the app refuses to overwrite it. Decks opened with **Open a CSV file** need **Download CSV**. Both ways keep existing columns and practice data, and append any newly used optional columns.
+
+Pronunciation requires browser speech support and a suitable Korean or Chinese voice.
+
+### Answer matching
+
+- Korean and English: case, extra whitespace, and final punctuation are ignored. Spaced slashes separate alternatives, and text in parentheses is optional in English answers.
+- Vietnamese: case is ignored and accents matter. Commas, semicolons, and spaced slashes separate alternatives.
+- Chinese: the listed Simplified or Traditional form is accepted, but not Pinyin.
+
+## Vocabulary files
+
+Headers determine the language:
 
 - Korean requires `Korean` and `English`. Optional columns include `Hanja`, `Category`, `Example_Korean` (or `Example`), and `Example_English`.
 - Chinese requires `Simplified` (or `Chinese`) and `Vietnamese`. Optional columns include `Traditional`, `Pinyin`, `Category`, and `Example`.
 
 Use a UTF-8 CSV with at least one usable entry. Practice skips blank, malformed, incomplete, and duplicate rows.
 
-Choose **System**, **Light**, or **Dark** from the **Theme** menu. Examples appear with revealed answers and in **Show all words** when the CSV provides them.
-
-Hanja appears with Korean prompts, revealed Korean answers, and entries in **Show all words**. Use the **Hanja** field in **Edit** or **Add word** to update it.
-
-After loading a CSV, select **Show all words** to see the entire deck. Select **Copy** beside an entry to copy its word. Use **Edit** beside a word or **Add word**, then select **Save entry**. A file opened from **Project CSV** is saved in place. For a file opened with **Load vocabulary CSV**, use **Download CSV** to keep your changes. Both save paths preserve existing columns and practice data and append any newly used optional columns.
-
-Choose a direction and optionally filter by category. Press Enter to check an answer, then Enter again to advance. An empty answer reveals the solution and counts as incorrect. Switching modes preserves session scores; loading another CSV or selecting **Restart session** clears them. Flashcard review, pronunciation, and remembered/practice-again ratings remain available.
-
-For Korean, English answers ignore case, extra whitespace, and final punctuation; spaced slash alternatives and optional parenthetical explanations work as before. For Chinese, Vietnamese answers ignore case and normalize Unicode while keeping accents. Commas, semicolons, and spaced slashes explicitly list Vietnamese alternatives. Chinese answers accept the listed Simplified or Traditional form, but not Pinyin.
-
-To save directly to a project CSV, run this command from the project folder:
-
-```sh
-python3 serve.py
-```
-
-Open http://127.0.0.1:8000/language_practice.html, select a file under **Project CSV**, and use **Save entry** to write updates automatically. The local server keeps the app available while it runs. Open the HTML directly for file-picker imports and CSV downloads. Pronunciation requires browser speech support and a suitable Korean or Chinese voice.
+To add a deck, put its CSV in a folder such as `active_korean2/`. The deck name comes from the filename: `active_korean2_unit6_etiquette.csv` appears as "Unit 6: Etiquette" under "Active Korean 2".
 
 ## Project structure
 
-- `language_practice.html` contains the page and dialog markup.
-- `assets/practice.css` contains the layout, typography, and themes.
+- `language_practice.html` contains the markup for every screen.
+- `assets/practice.css` contains the styles. The theme colors are variables at the top.
 - `assets/csv.js` handles CSV reading, entry validation, and export.
-- `assets/practice.js` runs quiz and flashcard sessions.
-- `assets/vocabulary.js` handles theme controls, file loading, and the vocabulary editor.
+- `assets/languages.js` holds language labels and answer matching.
+- `assets/session.js` holds round order and scoring.
+- `assets/ui.js` holds shared helpers: navigation between screens, theme, copy, and speech.
+- `assets/practice.js` runs the practice and results screens.
+- `assets/deck.js` runs the deck page and word editor.
+- `assets/library.js` runs the home screen, file loading, and saving.
 - `serve.py` serves the app locally and saves changes to project CSVs.
 
-Run `node tests/csv.test.cjs` to check CSV edits and export, and `python3 -B -m unittest discover -s tests` to check server saves and stale-file protection. The app requires no dependency install or build.
+## Tests
+
+```sh
+node tests/csv.test.cjs
+node tests/practice.test.cjs
+python3 -B -m unittest discover -s tests
+```

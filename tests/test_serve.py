@@ -1,4 +1,5 @@
 import http.client
+import json
 import tempfile
 import threading
 import unittest
@@ -12,7 +13,8 @@ import serve
 class SaveTest(unittest.TestCase):
     def test_only_current_version_from_app_origin_can_be_saved(self):
         with tempfile.TemporaryDirectory() as folder, patch.object(serve, "ROOT", Path(folder)):
-            csv = Path(folder) / "deck.csv"
+            csv = Path(folder) / "unit 1" / "deck.csv"
+            csv.parent.mkdir()
             original = b"\xef\xbb\xbfKorean,English\r\nword,original\r\n"
             updated = original.replace(b"original", b"updated")
             csv.write_bytes(original)
@@ -21,7 +23,9 @@ class SaveTest(unittest.TestCase):
                 worker.start()
                 try:
                     with closing(http.client.HTTPConnection("127.0.0.1", server.server_port, timeout=3)) as client:
-                        path = "/api/vocabulary/deck.csv"
+                        client.request("GET", "/api/vocabulary")
+                        self.assertEqual(json.loads(client.getresponse().read()), ["unit 1/deck.csv"])
+                        path = "/api/vocabulary/unit%201/deck.csv"
                         client.request("GET", path)
                         response = client.getresponse()
                         self.assertEqual(response.read(), original)

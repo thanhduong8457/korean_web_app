@@ -1,133 +1,179 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Language Vocabulary Practice</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vocabulary Practice</title>
   <link rel="stylesheet" href="assets/practice.css">
+  <!-- Order matters: these scripts share one global scope. See "Project structure" in README.md. -->
   <script defer src="assets/csv.js"></script>
+  <script defer src="assets/languages.js"></script>
+  <script defer src="assets/session.js"></script>
+  <script defer src="assets/ui.js"></script>
   <script defer src="assets/practice.js"></script>
-  <script defer src="assets/vocabulary.js"></script>
+  <script defer src="assets/deck.js"></script>
+  <script defer src="assets/library.js"></script>
 </head>
 <body>
-  <header>
-    <div class="toolbar">
-      <h1 id="pageTitle">Language Vocabulary Practice</h1>
-      <label class="theme-control">Theme
-        <select id="theme">
-          <option value="system">System</option>
-          <option value="light">Light</option>
-          <option value="dark">Dark</option>
-        </select>
-      </label>
-    </div>
-    <div class="controls">
-      <label>Practice mode
-        <select id="mode" disabled>
-          <option value="ko-en">Korean → English</option>
-          <option value="en-ko">English → Korean</option>
-        </select>
-      </label>
-      <label>Category
-        <select id="lessonFilter" disabled><option value="all">All categories</option></select>
-      </label>
-      <label>Activity
-        <select id="activity" disabled>
-          <option value="practice">Type an answer</option>
-          <option value="study">Review flashcards</option>
-        </select>
-      </label>
-      <button id="reset" disabled>Restart session</button>
-      <button id="loadCsv" type="button">Load vocabulary CSV</button>
-      <button id="showVocabulary" type="button" disabled>Show all words</button>
-      <label id="projectPanel" hidden>Project CSV · autosave
-        <select id="projectCsv"><option value="">Choose a file</option></select>
-      </label>
-    </div>
-    <p class="status" id="loadStatus" role="status">Choose a vocabulary database to start practicing.</p>
-    <div class="file-panel" id="filePanel">
-      <label for="csvFile">Choose a Korean or Chinese vocabulary CSV:</label>
-      <input id="csvFile" type="file" accept=".csv,text/csv">
-    </div>
-    <div class="stats" aria-label="Session progress">
-      <span>Answered: <strong id="answeredCount">0</strong></span>
-      <span>Correct: <strong id="correctCount">0</strong></span>
-      <span>Incorrect: <strong id="incorrectCount">0</strong></span>
-      <span>Accuracy: <strong id="accuracy">0%</strong></span>
-      <span id="cardCount">Waiting for vocabulary</span>
-    </div>
-    <div class="progress-bar-container" role="progressbar" aria-label="Session accuracy" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="accuracyBar">
-      <div class="progress-bar" id="progressBar"></div>
-    </div>
+  <header class="app-bar" id="appBar">
+    <button class="brand" id="brand" type="button">Vocabulary Practice</button>
+    <label class="theme-control">Theme
+      <select id="theme">
+        <option value="system">System</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+      </select>
+    </label>
   </header>
 
-  <main class="scene" aria-label="Vocabulary card">
-    <div class="card" id="card">
-      <div class="card-face front" id="frontFace">
-        <span class="category-badge" id="cardCategory">Vocabulary</span>
-        <div class="card-tools">
-          <button id="copyCard" type="button" disabled>Copy</button>
-          <button class="audio-btn" id="audio" type="button" title="Listen to pronunciation" aria-label="Listen to pronunciation" disabled>🔊</button>
+  <main>
+    <section class="screen" id="homeScreen" aria-labelledby="homeTitle">
+      <div class="heading-row">
+        <div>
+          <h1 id="homeTitle" tabindex="-1">Your decks</h1>
+          <p class="muted" id="homeIntro">Open a Korean or Chinese vocabulary CSV to start.</p>
         </div>
-        <div class="word-primary" id="frontWord">Ready to learn?</div>
-        <div class="word-sub" id="frontDetail"></div>
-        <div class="hint" id="cardHint">Select Load vocabulary CSV and choose your database to begin.</div>
+        <button id="openCsv" type="button">Open a CSV file</button>
+        <input id="csvFile" type="file" accept=".csv,text/csv" aria-label="Vocabulary CSV file" hidden>
       </div>
-      <div class="card-face back" id="backFace" inert aria-hidden="true">
-        <span class="category-badge">Answer</span>
-        <div class="word-meaning" id="backMeaning"></div>
-        <div class="word-sub" id="backHanja" lang="ko" hidden></div>
-        <div class="example" id="cardExample" hidden></div>
-        <div class="hint">Rate your recall below.</div>
+      <p class="status" id="loadStatus" role="status"></p>
+      <div id="library"></div>
+    </section>
+
+    <section class="screen" id="deckScreen" aria-labelledby="deckTitle" hidden>
+      <button class="quiet back" id="backToLibrary" type="button">← All decks</button>
+      <h1 id="deckTitle" tabindex="-1"></h1>
+      <p class="muted" id="deckStatus"></p>
+
+      <div class="setup">
+        <fieldset class="segmented">
+          <legend>Direction</legend>
+          <label><input type="radio" name="direction" id="askMeaning" checked><span id="askMeaningLabel"></span></label>
+          <label><input type="radio" name="direction" id="askWord"><span id="askWordLabel"></span></label>
+        </fieldset>
+        <label class="field">Category
+          <select id="category"></select>
+        </label>
+        <div class="activities">
+          <button class="activity primary" id="startFlashcards" type="button">
+            <strong>Flashcards</strong><span>Flip each card and rate your recall</span>
+          </button>
+          <button class="activity primary" id="startWrite" type="button">
+            <strong>Write</strong><span>Type the answer from memory</span>
+          </button>
+        </div>
+        <p class="muted" id="roundSize"></p>
       </div>
-    </div>
+
+      <div class="heading-row">
+        <h2>Words <span class="muted" id="wordCount"></span></h2>
+        <div class="button-row">
+          <button id="addWord" type="button">Add word</button>
+          <button id="downloadCsv" type="button">Download CSV</button>
+        </div>
+      </div>
+      <p class="status" id="editStatus" role="status"></p>
+      <input id="wordSearch" type="search" placeholder="Search words or meanings" aria-label="Search words or meanings">
+      <ul class="word-list" id="wordList"></ul>
+      <p class="muted" id="noWords" hidden>No words match your search.</p>
+    </section>
+
+    <section class="screen practice" id="practiceScreen" aria-label="Practice" hidden>
+      <div class="practice-bar">
+        <button class="quiet" id="quitPractice" type="button" aria-label="End practice">✕</button>
+        <progress id="progress" value="0" max="1" aria-label="Round progress"></progress>
+        <span class="muted" id="progressText"></span>
+      </div>
+
+      <div class="card-stage" id="cardStage">
+        <div class="card" id="card" tabindex="-1">
+          <div class="card-face" id="cardFront">
+            <div class="card-tools">
+              <span class="muted" id="cardCategory"></span>
+              <button class="quiet" id="listenPrompt" type="button">Listen</button>
+              <button class="quiet" id="copyPrompt" type="button">Copy</button>
+            </div>
+            <div class="card-content">
+              <p class="big-word" id="promptWord"></p>
+              <p class="notes" id="promptNotes"></p>
+            </div>
+          </div>
+          <div class="card-face card-back" id="cardBack" inert aria-hidden="true">
+            <div class="card-tools">
+              <span class="muted">Answer</span>
+              <button class="quiet" id="listenBack" type="button">Listen</button>
+            </div>
+            <div class="card-content">
+              <p class="big-word" id="backAnswer"></p>
+              <p class="notes" id="backNotes"></p>
+              <div class="example" id="backExample"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="flipPanel">
+        <button class="primary wide" id="flip" type="button">Show answer</button>
+        <p class="muted shortcuts"><kbd>Space</kbd> flip</p>
+      </div>
+      <div id="ratePanel" hidden>
+        <div class="rate-buttons">
+          <button class="again wide" id="again" type="button">Practice again</button>
+          <button class="remembered wide" id="remembered" type="button">Got it</button>
+        </div>
+        <p class="muted shortcuts"><kbd>1</kbd> practice again <kbd>2</kbd> got it <kbd>R</kbd> listen</p>
+      </div>
+
+      <form id="answerForm">
+        <label for="answer" id="answerLabel"></label>
+        <input id="answer" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="answerHelp">
+        <p class="muted" id="answerHelp"></p>
+        <button class="primary wide" id="check" type="submit">Show answer</button>
+      </form>
+
+      <div class="feedback" id="feedback" hidden>
+        <div class="feedback-body">
+          <div class="feedback-text">
+            <p id="feedbackTitle"></p>
+            <p class="feedback-answer" id="feedbackAnswer"></p>
+            <p class="notes" id="feedbackNotes"></p>
+            <div class="example" id="feedbackExample"></div>
+          </div>
+          <div class="button-row">
+            <button id="listenAnswer" type="button">Listen</button>
+            <button class="primary" id="continue" type="button">Continue</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen summary" id="summaryScreen" aria-labelledby="summaryTitle" hidden>
+      <h1 id="summaryTitle" tabindex="-1"></h1>
+      <p class="score" id="summaryScore"></p>
+      <p class="muted" id="summaryText"></p>
+      <div class="summary-actions">
+        <button class="primary wide" id="practiceMissed" type="button"></button>
+        <button class="wide" id="practiceAll" type="button">Start a new round</button>
+        <button class="quiet wide" id="summaryBack" type="button">Back to deck</button>
+      </div>
+      <div id="missedSection">
+        <h2>Words to review</h2>
+        <ul class="missed-list" id="missedList"></ul>
+      </div>
+    </section>
   </main>
-  <p class="copy-status" id="cardCopyStatus" role="status"></p>
 
-  <form class="practice-panel" id="answerForm">
-    <label for="answer" id="answerLabel">Type the English meaning</label>
-    <input id="answer" type="text" lang="en" placeholder="Your answer" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="answerHelp feedback" disabled>
-    <p class="hint" id="answerHelp">Capitalization, extra spaces, and final punctuation are ignored. An empty answer counts as incorrect.</p>
-    <div class="action-panel">
-      <button class="btn-action btn-easy" id="check" type="submit" disabled>Show answer</button>
-      <button class="btn-action" id="next" type="button" hidden>Next word →</button>
-    </div>
-    <p class="feedback" id="feedback" role="status" aria-live="polite"></p>
-    <div class="example" id="quizExample" hidden></div>
-  </form>
-
-  <section class="study-panel" id="studyPanel" aria-label="Flashcard review" hidden>
-    <button id="flip">Show answer</button>
-    <div class="action-panel">
-      <button class="btn-action btn-hard" id="hard" disabled>Practice again</button>
-      <button class="btn-action btn-easy" id="easy" disabled>Remembered</button>
-    </div>
-    <p class="hint" id="studyProgress"></p>
-  </section>
-  <p class="shortcuts" id="shortcuts">Press Enter to check your answer, then Enter for the next word.</p>
-
-  <dialog id="vocabularyDialog" aria-labelledby="vocabularyTitle">
-    <div class="toolbar">
-      <h2 id="vocabularyTitle">All words</h2>
-      <button id="closeVocabulary" type="button" autofocus>Close</button>
-    </div>
-    <p class="status" id="vocabularySummary"></p>
-    <div class="controls vocabulary-actions">
-      <button id="addWord" type="button">Add word</button>
-      <button id="downloadCsv" type="button">Download CSV</button>
-    </div>
-    <p class="status" id="editStatus" role="status"></p>
-    <p class="copy-status" id="copyStatus" role="status"></p>
-    <form id="entryForm" hidden>
-      <h3 id="entryTitle"></h3>
+  <dialog id="entryDialog" aria-labelledby="entryTitle">
+    <form id="entryForm">
+      <h2 id="entryTitle"></h2>
       <div class="entry-fields" id="entryFields"></div>
-      <p class="feedback incorrect" id="entryError" role="alert"></p>
-      <div class="controls">
-        <button type="submit">Save entry</button>
+      <p class="error" id="entryError" role="alert"></p>
+      <div class="button-row">
+        <button class="primary" type="submit">Save word</button>
         <button id="cancelEdit" type="button">Cancel</button>
       </div>
     </form>
-    <ul class="word-list" id="wordList"></ul>
   </dialog>
+  <p class="visually-hidden" id="announcer" role="status"></p>
 </body>
 </html>
