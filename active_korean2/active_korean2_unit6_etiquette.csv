@@ -1,36 +1,36 @@
-﻿Category,Korean,English,EnKo_Attempts,EnKo_Accuracy,KoEn_Attempts,KoEn_Accuracy,EnKo_Forgot,KoEn_Forgot,Example_Korean,Example_English,Hanja
-Etiquette,예의,etiquette / manners,0,0,0,0,,,어른에게 예의를 지켜야 돼요.,You must be polite to elders.,禮儀
-Etiquette,도서관,library,0,0,0,0,,,도서관에서 조용히 하세요.,Please be quiet in the library.,圖書館
-Etiquette,기숙사,dormitory,0,0,0,0,,,기숙사에서 요리해도 돼요?,May I cook in the dormitory?,寄宿舍
-Etiquette,교실,classroom,0,0,0,0,,,교실에서 음식을 먹으면 안 돼요.,You must not eat food in the classroom.,敎室
-Etiquette,공공장소,public place,0,0,0,0,,,공공장소에서 담배를 피우면 안 돼요.,You must not smoke in public places.,公共場所
-Etiquette,조용히,quietly,0,0,0,0,,,조용히 말해 주세요.,Please speak quietly.,
-Etiquette,사진,photo,0,0,0,0,,,여기에서 사진을 찍어도 돼요?,May I take pictures here?,寫眞
-Etiquette,담배,cigarette,0,0,0,0,,,여기에서 담배를 피우면 안 돼요.,You must not smoke here.,
-Etiquette,음식,food,0,0,0,0,,,박물관에 음식을 가지고 들어가면 안 돼요.,You can't bring food into the museum.,飮食
-Etiquette,먹다,to eat,0,0,0,0,,,여기에서 먹어도 돼요?,May I eat here?,
-Etiquette,마시다,to drink,0,0,0,0,,,물을 마셔도 돼요.,You may drink water.,
-Etiquette,앉다,to sit,0,0,0,0,,,여기에 앉아도 돼요?,May I sit here?,
-Etiquette,사용하다,to use,0,0,0,0,,,컴퓨터를 사용해도 돼요?,May I use the computer?,使用하다
-Etiquette,들어가다,to enter / go in,0,0,0,0,,,신발을 신고 들어가면 안 돼요.,You must not go in with your shoes on.,
-Etiquette,켜다,to turn on,0,0,0,0,,,에어컨을 켜도 돼요?,May I turn on the air conditioner?,
-Etiquette,끄다,to turn off,0,0,0,0,,,수업 시간에 휴대폰을 끄세요.,Turn off your phone during class.,
-Etiquette,허락,permission,0,0,0,0,,,부모님의 허락을 받았어요.,I got my parents' permission.,許諾
-Etiquette,금지,prohibition,0,0,0,0,,,여기는 주차 금지예요.,Parking is prohibited here.,禁止
-Etiquette,때,when / time,0,0,0,0,,,한국에 있을 때 한국어를 공부했어요.,"When I was in Korea, I studied Korean.",
-Etiquette,괜찮다,to be okay,0,0,0,0,,,창문을 열어도 괜찮아요?,Is it okay if I open the window?,
-Etiquette,피우다,to smoke,0,0,0,0,,,여기서 담배를 피우면 안 돼요.,You must not smoke here.,
-Etiquette,찍다,to take (a photo),0,0,0,0,,,사진을 찍어도 돼요?,May I take a photo?,
-Etiquette,벗다,to take off,0,0,0,0,,,신발을 벗어야 돼요.,You have to take off your shoes.,
-Etiquette,떠들다,to make noise,0,0,0,0,,,도서관에서 떠들면 안 돼요.,You must not make noise in the library.,
-Etiquette,뛰다,to run,0,0,0,0,,,복도에서 뛰지 마세요.,Don't run in the hallway.,
-Etiquette,줄을 서다,to stand in line,0,0,0,0,,,여기에서 줄을 서세요.,Please line up here.,
-Etiquette,만지다,to touch,0,0,0,0,,,그림을 만지면 안 돼요.,You must not touch the paintings.,
-Etiquette,주차하다,to park,0,0,0,0,,,여기에 주차해도 돼요?,May I park here?,駐車하다
-Etiquette,휴대폰,mobile phone,0,0,0,0,,,수업 시간에 휴대폰을 사용하면 안 돼요.,You can't use your phone in class.,携帶phone
-Etiquette,박물관,museum,0,0,0,0,,,박물관에서 사진을 찍으면 안 돼요.,You can't take pictures in the museum.,博物館
-Etiquette,미술관,art gallery,0,0,0,0,,,미술관에서 조용히 하세요.,Be quiet in the art gallery.,美術館
-Etiquette,창문,window,0,0,0,0,,,창문을 열어도 돼요?,May I open the window?,窓門
-Etiquette,열다,to open,0,0,0,0,,,문을 열어 주세요.,Please open the door.,
-Etiquette,닫다,to close,0,0,0,0,,,문을 닫아도 돼요?,May I close the door?,
-Etiquette,어른,elder / adult,0,0,0,0,,,어른 앞에서 예의를 지키세요.,Be polite in front of elders.,
+﻿Category,Korean,English,EnKo_Attempts,EnKo_Accuracy,KoEn_Attempts,KoEn_Accuracy,EnKo_Forgot,KoEn_Forgot,Example_Korean,Example_English,Hanja,Part_of_Speech
+Etiquette,예의,etiquette / manners,0,0,0,0,,,어른에게 예의를 지켜야 돼요.,You must be polite to elders.,禮儀,Noun
+Etiquette,도서관,library,0,0,0,0,,,도서관에서 조용히 하세요.,Please be quiet in the library.,圖書館,Noun
+Etiquette,기숙사,dormitory,0,0,0,0,,,기숙사에서 요리해도 돼요?,May I cook in the dormitory?,寄宿舍,Noun
+Etiquette,교실,classroom,0,0,0,0,,,교실에서 음식을 먹으면 안 돼요.,You must not eat food in the classroom.,敎室,Noun
+Etiquette,공공장소,public place,0,0,0,0,,,공공장소에서 담배를 피우면 안 돼요.,You must not smoke in public places.,公共場所,Noun
+Etiquette,조용히,quietly,0,0,0,0,,,조용히 말해 주세요.,Please speak quietly.,,Adverb
+Etiquette,사진,photo,0,0,0,0,,,여기에서 사진을 찍어도 돼요?,May I take pictures here?,寫眞,Noun
+Etiquette,담배,cigarette,0,0,0,0,,,여기에서 담배를 피우면 안 돼요.,You must not smoke here.,,Noun
+Etiquette,음식,food,0,0,0,0,,,박물관에 음식을 가지고 들어가면 안 돼요.,You can't bring food into the museum.,飮食,Noun
+Etiquette,먹다,to eat,0,0,0,0,,,여기에서 먹어도 돼요?,May I eat here?,,Verb
+Etiquette,마시다,to drink,0,0,0,0,,,물을 마셔도 돼요.,You may drink water.,,Verb
+Etiquette,앉다,to sit,0,0,0,0,,,여기에 앉아도 돼요?,May I sit here?,,Verb
+Etiquette,사용하다,to use,0,0,0,0,,,컴퓨터를 사용해도 돼요?,May I use the computer?,使用하다,Verb
+Etiquette,들어가다,to enter / go in,0,0,0,0,,,신발을 신고 들어가면 안 돼요.,You must not go in with your shoes on.,,Verb
+Etiquette,켜다,to turn on,0,0,0,0,,,에어컨을 켜도 돼요?,May I turn on the air conditioner?,,Verb
+Etiquette,끄다,to turn off,0,0,0,0,,,수업 시간에 휴대폰을 끄세요.,Turn off your phone during class.,,Verb
+Etiquette,허락,permission,0,0,0,0,,,부모님의 허락을 받았어요.,I got my parents' permission.,許諾,Noun
+Etiquette,금지,prohibition,0,0,0,0,,,여기는 주차 금지예요.,Parking is prohibited here.,禁止,Noun
+Etiquette,때,when / time,0,0,0,0,,,한국에 있을 때 한국어를 공부했어요.,"When I was in Korea, I studied Korean.",,Noun
+Etiquette,괜찮다,to be okay,0,0,0,0,,,창문을 열어도 괜찮아요?,Is it okay if I open the window?,,Adjective
+Etiquette,피우다,to smoke,0,0,0,0,,,여기서 담배를 피우면 안 돼요.,You must not smoke here.,,Verb
+Etiquette,찍다,to take (a photo),0,0,0,0,,,사진을 찍어도 돼요?,May I take a photo?,,Verb
+Etiquette,벗다,to take off,0,0,0,0,,,신발을 벗어야 돼요.,You have to take off your shoes.,,Verb
+Etiquette,떠들다,to make noise,0,0,0,0,,,도서관에서 떠들면 안 돼요.,You must not make noise in the library.,,Verb
+Etiquette,뛰다,to run,0,0,0,0,,,복도에서 뛰지 마세요.,Don't run in the hallway.,,Verb
+Etiquette,줄을 서다,to stand in line,0,0,0,0,,,여기에서 줄을 서세요.,Please line up here.,,Phrase
+Etiquette,만지다,to touch,0,0,0,0,,,그림을 만지면 안 돼요.,You must not touch the paintings.,,Verb
+Etiquette,주차하다,to park,0,0,0,0,,,여기에 주차해도 돼요?,May I park here?,駐車하다,Verb
+Etiquette,휴대폰,mobile phone,0,0,0,0,,,수업 시간에 휴대폰을 사용하면 안 돼요.,You can't use your phone in class.,携帶phone,Noun
+Etiquette,박물관,museum,0,0,0,0,,,박물관에서 사진을 찍으면 안 돼요.,You can't take pictures in the museum.,博物館,Noun
+Etiquette,미술관,art gallery,0,0,0,0,,,미술관에서 조용히 하세요.,Be quiet in the art gallery.,美術館,Noun
+Etiquette,창문,window,0,0,0,0,,,창문을 열어도 돼요?,May I open the window?,窓門,Noun
+Etiquette,열다,to open,0,0,0,0,,,문을 열어 주세요.,Please open the door.,,Verb
+Etiquette,닫다,to close,0,0,0,0,,,문을 닫아도 돼요?,May I close the door?,,Verb
+Etiquette,어른,elder / adult,0,0,0,0,,,어른 앞에서 예의를 지키세요.,Be polite in front of elders.,,Noun

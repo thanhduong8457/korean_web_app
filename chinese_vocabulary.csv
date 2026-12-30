@@ -1,21 +1,21 @@
-Simplified,Traditional,Pinyin,Vietnamese,Category,Example
-曾经,曾經,céngjīng,đã từng,General,
-如此,,rúcǐ,vẫn vậy,General,
-此刻,,cǐkè,giờ đây,General,
-忐忑,,tǎntè,sốt ruột,General,
-勉强,勉強,miǎnqiǎng,miễn cưỡng,General,
-天真,,tiānzhēn,hồn nhiên,General,
-当时,當時,dāngshí,đương thì,General,
-带领,帶領,dàilǐng,dẫn đầu,General,
-路径,路徑,lùjìng,con đường,General,
-蔷薇,薔薇,qiángwēi,tường vi,General,
-睁眼,睜眼,zhēng yǎn,mở mắt,General,
-真挚,真摯,zhēnzhì,chân thành,General,
-真切,,zhēnqiè,rõ ràng,General,
-凝结,凝結,níngjié,ngưng kết,General,
-伶仃,,língdīng,lẻ loi,General,
-守护,守護,shǒuhù,bảo vệ,General,
-陌生,,mòshēng,xa lạ,General,
-冷静,冷靜,lěngjìng,vắng lặng,General,
-脆弱,,cuìruò,yếu đuối,General,
-麻木,,mámù,"ê, tê",General,
+Simplified,Traditional,Pinyin,Vietnamese,Category,Example,Part_of_Speech
+曾经,曾經,céngjīng,đã từng,General,,Adverb
+如此,,rúcǐ,vẫn vậy,General,,Pronoun
+此刻,,cǐkè,giờ đây,General,,Noun
+忐忑,,tǎntè,sốt ruột,General,,Adjective
+勉强,勉強,miǎnqiǎng,miễn cưỡng,General,,Adjective
+天真,,tiānzhēn,hồn nhiên,General,,Adjective
+当时,當時,dāngshí,đương thì,General,,Noun
+带领,帶領,dàilǐng,dẫn đầu,General,,Verb
+路径,路徑,lùjìng,con đường,General,,Noun
+蔷薇,薔薇,qiángwēi,tường vi,General,,Noun
+睁眼,睜眼,zhēng yǎn,mở mắt,General,,Phrase
+真挚,真摯,zhēnzhì,chân thành,General,,Adjective
+真切,,zhēnqiè,rõ ràng,General,,Adjective
+凝结,凝結,níngjié,ngưng kết,General,,Verb
+伶仃,,língdīng,lẻ loi,General,,Adjective
+守护,守護,shǒuhù,bảo vệ,General,,Verb
+陌生,,mòshēng,xa lạ,General,,Adjective
+冷静,冷靜,lěngjìng,vắng lặng,General,,Adjective
+脆弱,,cuìruò,yếu đuối,General,,Adjective
+麻木,,mámù,"ê, tê",General,,Adjective

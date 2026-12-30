@@ -17,7 +17,8 @@ function showCard() {
   if (!item) { showSummary(); return; }
   round.checked = false;
 
-  $('cardCategory').textContent = item.cat;
+  $('cardCategory').textContent = [item.pos, item.cat].filter(Boolean).join(' · ');
+  $('backLabel').textContent = ['Answer', item.pos].filter(Boolean).join(' · ');
   $('promptWord').textContent = askMeaning ? item.word : item.meaning;
   $('promptWord').lang = askMeaning ? language.wordLang : language.meaningLang;
   $('promptNotes').textContent = askMeaning ? wordNotes(item, { withPinyin: false }).join('\n') : '';

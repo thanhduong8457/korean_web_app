@@ -10,7 +10,7 @@ function openDeck(deck) {
   $('askWordLabel').textContent = `${meaningName} → ${name}`;
   $('wordSearch').value = '';
   $('editStatus').textContent = '';
-  updateCategories();
+  updateFilters({ reset: true });
   showDeck();
 }
 
@@ -32,15 +32,26 @@ function renderDeck() {
   renderWords();
 }
 
-function updateCategories(selected = '') {
-  const categories = [...new Set(activeDeck.source.data.map(item => item.cat))].sort();
-  $('category').replaceChildren(new Option('All categories', ''), ...categories.map(cat => new Option(cat, cat)));
-  $('category').value = categories.includes(selected) ? selected : '';
+// Fill both filters from the deck, keeping the current choices when they still exist.
+function updateFilters({ reset = false } = {}) {
+  const { data } = activeDeck.source;
+  const types = new Set(data.map(item => item.pos).filter(Boolean));
+  const known = PARTS_OF_SPEECH.filter(type => types.has(type));
+  const other = [...types].filter(type => !PARTS_OF_SPEECH.includes(type)).sort();
+  fillFilter($('category'), 'All categories', [...new Set(data.map(item => item.cat))].sort(), reset);
+  fillFilter($('wordType'), 'All types', [...known, ...other], reset);
+}
+
+function fillFilter(select, allLabel, values, reset) {
+  const selected = reset ? '' : select.value;
+  select.replaceChildren(new Option(allLabel, ''), ...values.map(value => new Option(value, value)));
+  select.value = values.includes(selected) ? selected : '';
 }
 
 function selectedWords() {
   const category = $('category').value;
-  return activeDeck.source.data.filter(item => !category || item.cat === category);
+  const type = $('wordType').value;
+  return activeDeck.source.data.filter(item => (!category || item.cat === category) && (!type || item.pos === type));
 }
 
 function startPractice(activity) {
@@ -55,6 +66,7 @@ function renderWords() {
   const words = selected.filter(item => !query ||
     [item.word, item.meaning, item.hanja, item.traditional, item.pinyin].some(text => text?.normalize('NFC').toLowerCase().includes(query)));
   $('roundSize').textContent = `${selected.length} ${selected.length === 1 ? 'word' : 'words'} in this round`;
+  $('startFlashcards').disabled = $('startWrite').disabled = !selected.length;
   $('wordCount').textContent = `(${words.length})`;
   $('noWords').hidden = words.length > 0;
   $('wordList').replaceChildren(...words.map(wordRow));
@@ -72,7 +84,8 @@ function wordRow(item) {
     el('div', { className: 'word-text' },
       el('p', { className: 'word-heading' },
         el('strong', { textContent: item.word, lang: wordLang }),
-        el('span', { textContent: item.meaning, lang: meaningLang })),
+        el('span', { textContent: item.meaning, lang: meaningLang }),
+        item.pos ? el('span', { className: 'word-type', textContent: item.pos }) : null),
       el('p', { className: 'muted', textContent: [item.cat, ...wordNotes(item)].join(' · ') }),
       ...exampleNodes(item, language)),
     el('div', { className: 'word-actions' },
@@ -81,14 +94,14 @@ function wordRow(item) {
       button('Edit', () => openEditor(item))));
 }
 
-const FIELD_LABELS = { example: 'Example', exampleTranslation: 'Example translation', cat: 'Category' };
+const FIELD_LABELS = { example: 'Example', exampleTranslation: 'Example translation', pos: 'Word type', cat: 'Category' };
 
 function openEditor(entry = null) {
   editingEntry = entry;
   $('entryTitle').textContent = entry ? 'Edit word' : 'Add word';
   $('entryError').textContent = '';
   $('entryFields').replaceChildren(...Object.entries(activeDeck.source.fields).map(([key, column]) => {
-    const input = el(key.startsWith('example') ? 'textarea' : 'input', {
+    const input = key === 'pos' ? wordTypeSelect(entry?.pos) : el(key.startsWith('example') ? 'textarea' : 'input', {
       name: key,
       required: key === 'word' || key === 'meaning',
       value: entry?.[key] || '',
@@ -98,6 +111,14 @@ function openEditor(entry = null) {
   }));
   $('entryDialog').showModal();
   $('entryForm').elements.namedItem('word').focus();
+}
+
+// Keeps a value outside the standard list, so editing another field never drops it.
+function wordTypeSelect(current = '') {
+  const values = PARTS_OF_SPEECH.includes(current) || !current ? PARTS_OF_SPEECH : [current, ...PARTS_OF_SPEECH];
+  const select = el('select', { name: 'pos' }, new Option('Not set', ''), ...values.map(value => new Option(value, value)));
+  select.value = current;
+  return select;
 }
 
 async function saveEntry(event) {
@@ -121,7 +142,7 @@ async function saveEntry(event) {
   } finally {
     $('entryForm').inert = false;
   }
-  updateCategories($('category').value);
+  updateFilters();
   renderDeck();
   $('editStatus').textContent = activeDeck.project
     ? `Saved ${item.word} to ${activeDeck.filename}.`
@@ -143,6 +164,7 @@ function downloadDeck() {
 }
 
 $('category').addEventListener('change', renderWords);
+$('wordType').addEventListener('change', renderWords);
 $('wordSearch').addEventListener('input', renderWords);
 $('startFlashcards').addEventListener('click', () => startPractice('flashcards'));
 $('startWrite').addEventListener('click', () => startPractice('write'));

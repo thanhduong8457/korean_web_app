@@ -12,6 +12,7 @@ AGENTS.md above covers style, dataset rules, the manual test checklist, and comm
 python3 serve.py [--port 8000]                # run the app; edits write to the real CSVs
 node tests/csv.test.cjs                       # CSV parse/edit/export checks (plain asserts, silent on success)
 node tests/practice.test.cjs                  # answer matching and round scoring
+node tests/decks.test.cjs                     # every CSV against VOCABULARY_RULES.md; run after any CSV edit
 python3 -B -m unittest discover -s tests      # server save and stale-file checks
 python3 -B -m unittest tests.test_serve.SaveTest.test_only_current_version_from_app_origin_can_be_saved   # single test
 ```
@@ -30,7 +31,7 @@ The scripts are classic deferred scripts, not ES modules, because the page must 
 
 **The `source` object** returned by `readVocabulary()` is the central data structure. `source.data` holds the usable entries, and each entry's `record` points to its original row in `source.records`. `writeVocabulary()` emits untouched rows from their raw text and serializes only edited ones, so unknown columns, malformed rows, the BOM, and line endings survive a save. Keep that lossless round trip when changing `csv.js`.
 
-**Languages:** `readVocabulary()` detects `ko` or `zh` from the headers and maps internal keys (`word`, `meaning`, `cat`, `hanja`, and so on) to column names in `source.fields`. The editor form is generated from `fields`. `LANGUAGES` in `languages.js` holds labels, speech codes, and matching rules. A new language needs changes in both files; a new annotation field needs `fields` plus `wordNotes()`. Duplicates are keyed by word alone for Chinese, and by category, word, and meaning for Korean (`vocabularyKey()`).
+**Languages:** `readVocabulary()` detects `ko` or `zh` from the headers and maps internal keys (`word`, `meaning`, `cat`, `hanja`, and so on) to column names in `source.fields`. The editor form is generated from `fields`. `LANGUAGES` in `languages.js` holds labels, speech codes, and matching rules. A new language needs changes in both files; a new annotation field needs `fields` plus `wordNotes()`. `PARTS_OF_SPEECH` there is the single list of word types; the editor, the filter, and `decks.test.cjs` use it, and `VOCABULARY_RULES.md` documents it. Duplicates are keyed by word alone for Chinese, and by category, word, and meaning for Korean (`vocabularyKey()`).
 
 **Saving:** `saveEntry()` edits a `structuredClone` of `source` and swaps it in only on success. With `activeDeck.project` set, it POSTs the whole file: the server checks `If-Match` against the SHA-256 ETag (412 if the file changed on disk), requires the app's own `Host` and `Origin`, and replaces the file atomically. Without it, the edit stays in memory and `hasEdits` triggers discard warnings until the CSV is downloaded.
 
@@ -41,7 +42,7 @@ The scripts are classic deferred scripts, not ES modules, because the page must 
 Newer Korean decks use this header, with a UTF-8 BOM and CRLF line endings:
 
 ```
-Category,Korean,English,EnKo_Attempts,EnKo_Accuracy,KoEn_Attempts,KoEn_Accuracy,EnKo_Forgot,KoEn_Forgot,Example_Korean,Example_English,Hanja
+Category,Korean,English,EnKo_Attempts,EnKo_Accuracy,KoEn_Attempts,KoEn_Accuracy,EnKo_Forgot,KoEn_Forgot,Example_Korean,Example_English,Hanja,Part_of_Speech
 ```
 
-The app preserves the practice columns but never updates them; scores exist only in memory for one round. Older decks lack the example and Hanja columns, and `unit1-5.csv` and `chinese_vocabulary.csv` use LF, so check a file before editing it.
+The app preserves the practice columns but never updates them; scores exist only in memory for one round. Every deck has `Part_of_Speech`. Older decks lack the example and Hanja columns, and `unit1-5.csv` and `chinese_vocabulary.csv` use LF, so check a file before editing it.

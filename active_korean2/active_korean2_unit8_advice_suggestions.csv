@@ -1,37 +1,37 @@
-﻿Category,Korean,English,EnKo_Attempts,EnKo_Accuracy,KoEn_Attempts,KoEn_Accuracy,EnKo_Forgot,KoEn_Forgot,Example_Korean,Example_English,Hanja
-Advice & Suggestions,충고,advice,0,0,0,0,,,선배의 충고를 들었어요.,I listened to my senior's advice.,忠告
-Advice & Suggestions,제안,suggestion,0,0,0,0,,,좋은 제안이에요.,That's a good suggestion.,提案
-Advice & Suggestions,건강,health,0,0,0,0,,,운동은 건강에 좋아요.,Exercise is good for your health.,健康
-Advice & Suggestions,운동,exercise,0,0,0,0,,,매일 운동하는 게 어때요?,How about exercising every day?,運動
-Advice & Suggestions,요가,yoga,0,0,0,0,,,요가는 여자들한테 좋아요.,Yoga is good for women.,
-Advice & Suggestions,수영,swimming,0,0,0,0,,,수영을 해 보세요.,Try swimming.,水泳
-Advice & Suggestions,담배,cigarette,0,0,0,0,,,담배는 건강에 나빠요.,Smoking is bad for your health.,
-Advice & Suggestions,술,alcohol,0,0,0,0,,,술을 많이 마시지 마세요.,Don't drink too much alcohol.,
-Advice & Suggestions,커피,coffee,0,0,0,0,,,커피를 너무 많이 마시면 안 좋아요.,Drinking too much coffee is not good.,
-Advice & Suggestions,약,medicine,0,0,0,0,,,이 약을 먹어 보세요.,Try taking this medicine.,藥
-Advice & Suggestions,몸,body,0,0,0,0,,,몸이 안 좋아요.,I don't feel well.,
-Advice & Suggestions,스트레스,stress,0,0,0,0,,,스트레스를 많이 받아요.,I get a lot of stress.,
-Advice & Suggestions,좋다,to be good,0,0,0,0,,,채소는 몸에 좋아요.,Vegetables are good for your body.,
-Advice & Suggestions,나쁘다,to be bad,0,0,0,0,,,늦게 자는 것은 건강에 나빠요.,Sleeping late is bad for your health.,
-Advice & Suggestions,걱정하다,to worry,0,0,0,0,,,걱정하지 마세요.,Don't worry.,
-Advice & Suggestions,보이다,to look / seem,0,0,0,0,,,피곤해 보여요.,You look tired.,
-Advice & Suggestions,해 보다,to try doing,0,0,0,0,,,한국 음식을 만들어 보세요.,Try making Korean food.,
-Advice & Suggestions,쉬다,to rest,0,0,0,0,,,좀 쉬는 게 어때요?,How about resting a bit?,
-Advice & Suggestions,친구,friend,0,0,0,0,,,친구한테 이야기해 보세요.,Try talking to a friend.,親舊
-Advice & Suggestions,아이,child,0,0,0,0,,,우유는 아이들한테 좋아요.,Milk is good for children.,
-Advice & Suggestions,여자,woman,0,0,0,0,,,이 운동은 여자들한테 인기가 있어요.,This exercise is popular with women.,女子
-Advice & Suggestions,남자,man,0,0,0,0,,,남자들은 축구를 많이 해요.,Men often play soccer.,男子
-Advice & Suggestions,고민,worry / concern,0,0,0,0,,,요즘 고민이 있어요.,I have a worry these days.,苦悶
-Advice & Suggestions,살을 빼다,to lose weight,0,0,0,0,,,살을 빼고 싶어요.,I want to lose weight.,
-Advice & Suggestions,살이 찌다,to gain weight,0,0,0,0,,,요즘 살이 쪘어요.,I've gained weight recently.,
-Advice & Suggestions,잠,sleep,0,0,0,0,,,잠을 잘 못 자요.,I can't sleep well.,
-Advice & Suggestions,산책하다,to take a walk,0,0,0,0,,,저녁에 산책하는 게 어때요?,How about taking a walk in the evening?,散策하다
-Advice & Suggestions,채소,vegetables,0,0,0,0,,,채소를 많이 드세요.,Eat a lot of vegetables.,菜蔬
-Advice & Suggestions,과일,fruit,0,0,0,0,,,과일은 몸에 좋아요.,Fruit is good for your body.,
-Advice & Suggestions,끊다,to quit,0,0,0,0,,,담배를 끊는 게 어때요?,How about quitting smoking?,
-Advice & Suggestions,일찍,early,0,0,0,0,,,일찍 자 보세요.,Try going to bed early.,
-Advice & Suggestions,늦게,late,0,0,0,0,,,늦게 자는 것은 건강에 나빠요.,Going to bed late is bad for your health.,
-Advice & Suggestions,자주,often,0,0,0,0,,,자주 운동하세요.,Exercise often.,
-Advice & Suggestions,피곤하다,to be tired,0,0,0,0,,,피곤해 보여요. 좀 쉬세요.,You look tired. Rest a bit.,疲困하다
-Advice & Suggestions,마음,mind / heart,0,0,0,0,,,음악을 들으면 마음이 편해요.,Listening to music calms my mind.,
-Advice & Suggestions,편하다,to be comfortable,0,0,0,0,,,이 운동은 몸이 편해요.,This exercise is comfortable for the body.,便하다
+﻿Category,Korean,English,EnKo_Attempts,EnKo_Accuracy,KoEn_Attempts,KoEn_Accuracy,EnKo_Forgot,KoEn_Forgot,Example_Korean,Example_English,Hanja,Part_of_Speech
+Advice & Suggestions,충고,advice,0,0,0,0,,,선배의 충고를 들었어요.,I listened to my senior's advice.,忠告,Noun
+Advice & Suggestions,제안,suggestion,0,0,0,0,,,좋은 제안이에요.,That's a good suggestion.,提案,Noun
+Advice & Suggestions,건강,health,0,0,0,0,,,운동은 건강에 좋아요.,Exercise is good for your health.,健康,Noun
+Advice & Suggestions,운동,exercise,0,0,0,0,,,매일 운동하는 게 어때요?,How about exercising every day?,運動,Noun
+Advice & Suggestions,요가,yoga,0,0,0,0,,,요가는 여자들한테 좋아요.,Yoga is good for women.,,Noun
+Advice & Suggestions,수영,swimming,0,0,0,0,,,수영을 해 보세요.,Try swimming.,水泳,Noun
+Advice & Suggestions,담배,cigarette,0,0,0,0,,,담배는 건강에 나빠요.,Smoking is bad for your health.,,Noun
+Advice & Suggestions,술,alcohol,0,0,0,0,,,술을 많이 마시지 마세요.,Don't drink too much alcohol.,,Noun
+Advice & Suggestions,커피,coffee,0,0,0,0,,,커피를 너무 많이 마시면 안 좋아요.,Drinking too much coffee is not good.,,Noun
+Advice & Suggestions,약,medicine,0,0,0,0,,,이 약을 먹어 보세요.,Try taking this medicine.,藥,Noun
+Advice & Suggestions,몸,body,0,0,0,0,,,몸이 안 좋아요.,I don't feel well.,,Noun
+Advice & Suggestions,스트레스,stress,0,0,0,0,,,스트레스를 많이 받아요.,I get a lot of stress.,,Noun
+Advice & Suggestions,좋다,to be good,0,0,0,0,,,채소는 몸에 좋아요.,Vegetables are good for your body.,,Adjective
+Advice & Suggestions,나쁘다,to be bad,0,0,0,0,,,늦게 자는 것은 건강에 나빠요.,Sleeping late is bad for your health.,,Adjective
+Advice & Suggestions,걱정하다,to worry,0,0,0,0,,,걱정하지 마세요.,Don't worry.,,Verb
+Advice & Suggestions,보이다,to look / seem,0,0,0,0,,,피곤해 보여요.,You look tired.,,Verb
+Advice & Suggestions,해 보다,to try doing,0,0,0,0,,,한국 음식을 만들어 보세요.,Try making Korean food.,,Phrase
+Advice & Suggestions,쉬다,to rest,0,0,0,0,,,좀 쉬는 게 어때요?,How about resting a bit?,,Verb
+Advice & Suggestions,친구,friend,0,0,0,0,,,친구한테 이야기해 보세요.,Try talking to a friend.,親舊,Noun
+Advice & Suggestions,아이,child,0,0,0,0,,,우유는 아이들한테 좋아요.,Milk is good for children.,,Noun
+Advice & Suggestions,여자,woman,0,0,0,0,,,이 운동은 여자들한테 인기가 있어요.,This exercise is popular with women.,女子,Noun
+Advice & Suggestions,남자,man,0,0,0,0,,,남자들은 축구를 많이 해요.,Men often play soccer.,男子,Noun
+Advice & Suggestions,고민,worry / concern,0,0,0,0,,,요즘 고민이 있어요.,I have a worry these days.,苦悶,Noun
+Advice & Suggestions,살을 빼다,to lose weight,0,0,0,0,,,살을 빼고 싶어요.,I want to lose weight.,,Phrase
+Advice & Suggestions,살이 찌다,to gain weight,0,0,0,0,,,요즘 살이 쪘어요.,I've gained weight recently.,,Phrase
+Advice & Suggestions,잠,sleep,0,0,0,0,,,잠을 잘 못 자요.,I can't sleep well.,,Noun
+Advice & Suggestions,산책하다,to take a walk,0,0,0,0,,,저녁에 산책하는 게 어때요?,How about taking a walk in the evening?,散策하다,Verb
+Advice & Suggestions,채소,vegetables,0,0,0,0,,,채소를 많이 드세요.,Eat a lot of vegetables.,菜蔬,Noun
+Advice & Suggestions,과일,fruit,0,0,0,0,,,과일은 몸에 좋아요.,Fruit is good for your body.,,Noun
+Advice & Suggestions,끊다,to quit,0,0,0,0,,,담배를 끊는 게 어때요?,How about quitting smoking?,,Verb
+Advice & Suggestions,일찍,early,0,0,0,0,,,일찍 자 보세요.,Try going to bed early.,,Adverb
+Advice & Suggestions,늦게,late,0,0,0,0,,,늦게 자는 것은 건강에 나빠요.,Going to bed late is bad for your health.,,Phrase
+Advice & Suggestions,자주,often,0,0,0,0,,,자주 운동하세요.,Exercise often.,,Adverb
+Advice & Suggestions,피곤하다,to be tired,0,0,0,0,,,피곤해 보여요. 좀 쉬세요.,You look tired. Rest a bit.,疲困하다,Adjective
+Advice & Suggestions,마음,mind / heart,0,0,0,0,,,음악을 들으면 마음이 편해요.,Listening to music calms my mind.,,Noun
+Advice & Suggestions,편하다,to be comfortable,0,0,0,0,,,이 운동은 몸이 편해요.,This exercise is comfortable for the body.,便하다,Adjective

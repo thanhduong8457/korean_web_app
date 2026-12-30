@@ -18,6 +18,12 @@ const LANGUAGES = {
   }
 };
 
+// The only values allowed in the Part_of_Speech column. VOCABULARY_RULES.md explains how to choose one.
+const PARTS_OF_SPEECH = [
+  'Noun', 'Pronoun', 'Numeral', 'Counter', 'Verb', 'Adjective', 'Determiner', 'Adverb',
+  'Particle', 'Suffix', 'Interjection', 'Grammar', 'Phrase'
+];
+
 function isCorrectAnswer(item, answer, language, askMeaning) {
   return Boolean(answer.trim()) && LANGUAGES[language].accepts(item, answer, askMeaning);
 }

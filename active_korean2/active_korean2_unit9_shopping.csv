@@ -1,41 +1,41 @@
-﻿Category,Korean,English,EnKo_Attempts,EnKo_Accuracy,KoEn_Attempts,KoEn_Accuracy,EnKo_Forgot,KoEn_Forgot,Example_Korean,Example_English,Hanja
-Shopping,쇼핑,shopping,0,0,0,0,,,주말에 쇼핑하러 가요.,I go shopping on the weekend.,
-Shopping,옷,clothes,0,0,0,0,,,예쁜 옷을 사고 싶어요.,I want to buy pretty clothes.,
-Shopping,바지,pants,0,0,0,0,,,이 바지는 너무 길어요.,These pants are too long.,
-Shopping,치마,skirt,0,0,0,0,,,짧은 치마를 사고 싶은데요.,I'd like to buy a short skirt.,
-Shopping,셔츠,shirt,0,0,0,0,,,하얀색 셔츠 있어요?,Do you have a white shirt?,
-Shopping,신발,shoes,0,0,0,0,,,신발이 작아서 바꾸고 싶어요.,"The shoes are small, so I want to exchange them.",
-Shopping,모자,hat,0,0,0,0,,,이 모자가 더 예뻐요.,This hat is prettier.,帽子
-Shopping,가방,bag,0,0,0,0,,,작은 가방을 찾고 있어요.,I'm looking for a small bag.,
-Shopping,색깔,color,0,0,0,0,,,무슨 색깔을 좋아하세요?,What color do you like?,色깔
-Shopping,빨간색,red,0,0,0,0,,,빨간색 치마를 샀어요.,I bought a red skirt.,빨간色
-Shopping,파란색,blue,0,0,0,0,,,파란색으로 바꿔 주세요.,Please change it to blue.,파란色
-Shopping,검은색,black,0,0,0,0,,,검은색 바지 있어요?,Do you have black pants?,검은色
-Shopping,하얀색,white,0,0,0,0,,,하얀색 셔츠가 잘 어울려요.,The white shirt suits you well.,하얀色
-Shopping,비싸다,to be expensive,0,0,0,0,,,이 가방은 너무 비싸요.,This bag is too expensive.,
-Shopping,싸다,to be cheap,0,0,0,0,,,이것보다 저것이 더 싸요.,That one is cheaper than this one.,
-Shopping,크다,to be big,0,0,0,0,,,큰 사이즈로 바꿔 주세요.,Please exchange it for a large size.,
-Shopping,작다,to be small,0,0,0,0,,,신발이 좀 작아요.,The shoes are a little small.,
-Shopping,길다,to be long,0,0,0,0,,,긴 치마를 좋아해요.,I like long skirts.,
-Shopping,짧다,to be short (length),0,0,0,0,,,바지가 너무 짧아요.,The pants are too short.,
-Shopping,바꾸다,to change / exchange,0,0,0,0,,,다른 색깔로 바꿀 수 있어요?,Can I change it to another color?,
-Shopping,교환하다,to exchange,0,0,0,0,,,영수증이 있으면 교환할 수 있어요.,You can exchange it if you have the receipt.,交換하다
-Shopping,보다,than (comparison),0,0,0,0,,,언니가 저보다 키가 더 커요.,My older sister is taller than me.,
-Shopping,추천하다,to recommend,0,0,0,0,,,좋은 옷을 추천해 주세요.,Please recommend some good clothes.,推薦하다
-Shopping,구두,dress shoes,0,0,0,0,,,검은색 구두를 사고 싶어요.,I want to buy black dress shoes.,
-Shopping,운동화,sneakers,0,0,0,0,,,운동화를 신어 봐도 돼요?,May I try on the sneakers?,運動靴
-Shopping,코트,coat,0,0,0,0,,,따뜻한 코트를 찾고 있어요.,I'm looking for a warm coat.,
-Shopping,원피스,dress,0,0,0,0,,,이 원피스가 더 예뻐요.,This dress is prettier.,
-Shopping,사이즈,size,0,0,0,0,,,더 큰 사이즈 있어요?,Do you have a bigger size?,
-Shopping,입어 보다,to try on (clothes),0,0,0,0,,,이 옷을 입어 봐도 돼요?,May I try these clothes on?,
-Shopping,신어 보다,to try on (shoes),0,0,0,0,,,이 신발 신어 보세요.,Try on these shoes.,
-Shopping,어울리다,to suit,0,0,0,0,,,그 색깔이 잘 어울려요.,That color suits you well.,
-Shopping,마음에 들다,to like,0,0,0,0,,,이 가방이 마음에 들어요.,I like this bag.,
-Shopping,영수증,receipt,0,0,0,0,,,영수증 있으세요?,Do you have the receipt?,領收證
-Shopping,환불하다,to refund,0,0,0,0,,,영수증이 있으면 환불할 수 있어요.,You can get a refund with the receipt.,還拂하다
-Shopping,백화점,department store,0,0,0,0,,,백화점이 시장보다 비싸요.,Department stores are pricier than markets.,百貨店
-Shopping,노란색,yellow,0,0,0,0,,,노란색 티셔츠를 샀어요.,I bought a yellow T-shirt.,노란色
-Shopping,초록색,green,0,0,0,0,,,초록색 모자가 예뻐요.,The green hat is pretty.,草綠色
-Shopping,회색,gray,0,0,0,0,,,회색 바지로 바꿔 주세요.,Please change it to gray pants.,灰色
-Shopping,어떤,what kind of / which,0,0,0,0,,,어떤 옷을 찾으세요?,What kind of clothes are you looking for?,
-Shopping,더,more,0,0,0,0,,,이것보다 더 싼 거 있어요?,Do you have something cheaper than this?,
+﻿Category,Korean,English,EnKo_Attempts,EnKo_Accuracy,KoEn_Attempts,KoEn_Accuracy,EnKo_Forgot,KoEn_Forgot,Example_Korean,Example_English,Hanja,Part_of_Speech
+Shopping,쇼핑,shopping,0,0,0,0,,,주말에 쇼핑하러 가요.,I go shopping on the weekend.,,Noun
+Shopping,옷,clothes,0,0,0,0,,,예쁜 옷을 사고 싶어요.,I want to buy pretty clothes.,,Noun
+Shopping,바지,pants,0,0,0,0,,,이 바지는 너무 길어요.,These pants are too long.,,Noun
+Shopping,치마,skirt,0,0,0,0,,,짧은 치마를 사고 싶은데요.,I'd like to buy a short skirt.,,Noun
+Shopping,셔츠,shirt,0,0,0,0,,,하얀색 셔츠 있어요?,Do you have a white shirt?,,Noun
+Shopping,신발,shoes,0,0,0,0,,,신발이 작아서 바꾸고 싶어요.,"The shoes are small, so I want to exchange them.",,Noun
+Shopping,모자,hat,0,0,0,0,,,이 모자가 더 예뻐요.,This hat is prettier.,帽子,Noun
+Shopping,가방,bag,0,0,0,0,,,작은 가방을 찾고 있어요.,I'm looking for a small bag.,,Noun
+Shopping,색깔,color,0,0,0,0,,,무슨 색깔을 좋아하세요?,What color do you like?,色깔,Noun
+Shopping,빨간색,red,0,0,0,0,,,빨간색 치마를 샀어요.,I bought a red skirt.,빨간色,Noun
+Shopping,파란색,blue,0,0,0,0,,,파란색으로 바꿔 주세요.,Please change it to blue.,파란色,Noun
+Shopping,검은색,black,0,0,0,0,,,검은색 바지 있어요?,Do you have black pants?,검은色,Noun
+Shopping,하얀색,white,0,0,0,0,,,하얀색 셔츠가 잘 어울려요.,The white shirt suits you well.,하얀色,Noun
+Shopping,비싸다,to be expensive,0,0,0,0,,,이 가방은 너무 비싸요.,This bag is too expensive.,,Adjective
+Shopping,싸다,to be cheap,0,0,0,0,,,이것보다 저것이 더 싸요.,That one is cheaper than this one.,,Adjective
+Shopping,크다,to be big,0,0,0,0,,,큰 사이즈로 바꿔 주세요.,Please exchange it for a large size.,,Adjective
+Shopping,작다,to be small,0,0,0,0,,,신발이 좀 작아요.,The shoes are a little small.,,Adjective
+Shopping,길다,to be long,0,0,0,0,,,긴 치마를 좋아해요.,I like long skirts.,,Adjective
+Shopping,짧다,to be short (length),0,0,0,0,,,바지가 너무 짧아요.,The pants are too short.,,Adjective
+Shopping,바꾸다,to change / exchange,0,0,0,0,,,다른 색깔로 바꿀 수 있어요?,Can I change it to another color?,,Verb
+Shopping,교환하다,to exchange,0,0,0,0,,,영수증이 있으면 교환할 수 있어요.,You can exchange it if you have the receipt.,交換하다,Verb
+Shopping,보다,than (comparison),0,0,0,0,,,언니가 저보다 키가 더 커요.,My older sister is taller than me.,,Particle
+Shopping,추천하다,to recommend,0,0,0,0,,,좋은 옷을 추천해 주세요.,Please recommend some good clothes.,推薦하다,Verb
+Shopping,구두,dress shoes,0,0,0,0,,,검은색 구두를 사고 싶어요.,I want to buy black dress shoes.,,Noun
+Shopping,운동화,sneakers,0,0,0,0,,,운동화를 신어 봐도 돼요?,May I try on the sneakers?,運動靴,Noun
+Shopping,코트,coat,0,0,0,0,,,따뜻한 코트를 찾고 있어요.,I'm looking for a warm coat.,,Noun
+Shopping,원피스,dress,0,0,0,0,,,이 원피스가 더 예뻐요.,This dress is prettier.,,Noun
+Shopping,사이즈,size,0,0,0,0,,,더 큰 사이즈 있어요?,Do you have a bigger size?,,Noun
+Shopping,입어 보다,to try on (clothes),0,0,0,0,,,이 옷을 입어 봐도 돼요?,May I try these clothes on?,,Phrase
+Shopping,신어 보다,to try on (shoes),0,0,0,0,,,이 신발 신어 보세요.,Try on these shoes.,,Phrase
+Shopping,어울리다,to suit,0,0,0,0,,,그 색깔이 잘 어울려요.,That color suits you well.,,Verb
+Shopping,마음에 들다,to like,0,0,0,0,,,이 가방이 마음에 들어요.,I like this bag.,,Phrase
+Shopping,영수증,receipt,0,0,0,0,,,영수증 있으세요?,Do you have the receipt?,領收證,Noun
+Shopping,환불하다,to refund,0,0,0,0,,,영수증이 있으면 환불할 수 있어요.,You can get a refund with the receipt.,還拂하다,Verb
+Shopping,백화점,department store,0,0,0,0,,,백화점이 시장보다 비싸요.,Department stores are pricier than markets.,百貨店,Noun
+Shopping,노란색,yellow,0,0,0,0,,,노란색 티셔츠를 샀어요.,I bought a yellow T-shirt.,노란色,Noun
+Shopping,초록색,green,0,0,0,0,,,초록색 모자가 예뻐요.,The green hat is pretty.,草綠色,Noun
+Shopping,회색,gray,0,0,0,0,,,회색 바지로 바꿔 주세요.,Please change it to gray pants.,灰色,Noun
+Shopping,어떤,what kind of / which,0,0,0,0,,,어떤 옷을 찾으세요?,What kind of clothes are you looking for?,,Determiner
+Shopping,더,more,0,0,0,0,,,이것보다 더 싼 거 있어요?,Do you have something cheaper than this?,,Adverb

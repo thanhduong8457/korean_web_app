@@ -54,6 +54,9 @@
         <label class="field">Category
           <select id="category"></select>
         </label>
+        <label class="field">Word type
+          <select id="wordType"></select>
+        </label>
         <div class="activities">
           <button class="activity primary" id="startFlashcards" type="button">
             <strong>Flashcards</strong><span>Flip each card and rate your recall</span>
@@ -75,7 +78,7 @@
       <p class="status" id="editStatus" role="status"></p>
       <input id="wordSearch" type="search" placeholder="Search words or meanings" aria-label="Search words or meanings">
       <ul class="word-list" id="wordList"></ul>
-      <p class="muted" id="noWords" hidden>No words match your search.</p>
+      <p class="muted" id="noWords" hidden>No words match these filters.</p>
     </section>
 
     <section class="screen practice" id="practiceScreen" aria-label="Practice" hidden>
@@ -100,7 +103,7 @@
           </div>
           <div class="card-face card-back" id="cardBack" inert aria-hidden="true">
             <div class="card-tools">
-              <span class="muted">Answer</span>
+              <span class="muted" id="backLabel"></span>
               <button class="quiet" id="listenBack" type="button">Listen</button>
             </div>
             <div class="card-content">

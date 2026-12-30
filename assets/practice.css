@@ -111,7 +111,7 @@ textarea { resize: vertical; }
 .back { margin-left: -10px; }
 .setup {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 16px;
   margin-block: 20px 32px;
   padding: 20px;
@@ -119,14 +119,14 @@ textarea { resize: vertical; }
   border: 1px solid var(--line);
   border-radius: var(--radius);
 }
-.segmented { min-width: 0; border: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.segmented { grid-column: span 2; min-width: 0; border: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .segmented legend { margin-bottom: 6px; color: var(--muted); font-size: .9rem; }
 .segmented label { position: relative; flex: 1 1 auto; }
 .segmented input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
 .segmented span { display: grid; place-items: center; min-height: 44px; padding: 8px 12px; border: 1px solid var(--control-line); border-radius: 10px; }
 .segmented input:checked + span { background: var(--primary); border-color: var(--primary); color: var(--on-primary); font-weight: 600; }
 .segmented input:focus-visible + span { outline: 3px solid var(--primary); outline-offset: 2px; }
-.activities { grid-column: 1 / -1; display: grid; grid-template-columns: inherit; gap: 16px; }
+.activities { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 .activity { display: grid; gap: 2px; padding: 16px; text-align: left; border-radius: var(--radius); }
 .activity strong { font-size: 1.15rem; }
 .activity span { font-weight: 400; font-size: .9rem; }
@@ -138,6 +138,8 @@ textarea { resize: vertical; }
 .word-heading { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 14px; }
 .word-heading strong { font-size: 1.35rem; }
 .word-actions { display: flex; flex: none; }
+
+.word-type { padding: 1px 8px; border: 1px solid var(--control-line); border-radius: 999px; color: var(--muted); font-size: .8rem; }
 
 /* Practice */
 .practice { display: flex; flex-direction: column; gap: 20px; max-width: 680px; min-height: 100dvh; padding-bottom: 24px; }
@@ -211,11 +213,13 @@ kbd { margin-left: 8px; padding: 1px 6px; border: 1px solid var(--line); border-
 }
 #entryDialog::backdrop { background: rgb(10 15 28 / .6); }
 .entry-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 12px; margin-block: 14px; }
+.entry-fields .field:has(textarea) { grid-column: 1 / -1; }
 .error { margin-bottom: 12px; }
 
 @media (max-width: 600px) {
   .app-bar, .screen { padding-inline: 16px; }
-  .setup, .activities { grid-template-columns: minmax(0, 1fr); }
+  .setup { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .activities { grid-template-columns: minmax(0, 1fr); }
   .setup { padding: 16px; }
   .word-list li { flex-direction: column; gap: 4px; }
   .word-actions { margin-left: -10px; }
