@@ -1,0 +1,37 @@
+﻿Category,Korean,English,EnKo_Attempts,EnKo_Accuracy,KoEn_Attempts,KoEn_Accuracy,EnKo_Forgot,KoEn_Forgot,Example_Korean,Example_English,Hanja
+Hospital,병원,hospital,0,0,0,0,,,아파서 병원에 갔어요.,I went to the hospital because I was sick.,病院
+Hospital,의사,doctor,0,0,0,0,,,의사 선생님이 쉬라고 했어요.,The doctor told me to rest.,醫師
+Hospital,간호사,nurse,0,0,0,0,,,간호사가 이름을 불렀어요.,The nurse called my name.,看護師
+Hospital,약,medicine,0,0,0,0,,,하루에 세 번 약을 드세요.,Take the medicine three times a day.,藥
+Hospital,머리,head,0,0,0,0,,,머리가 아파요.,My head hurts.,
+Hospital,배,stomach,0,0,0,0,,,배가 아파서 밥을 못 먹어요.,"My stomach hurts, so I can't eat.",
+Hospital,목,throat / neck,0,0,0,0,,,목도 아파요.,My throat hurts too.,
+Hospital,눈,eye,0,0,0,0,,,눈이 아파서 책을 못 읽어요.,"My eyes hurt, so I can't read.",
+Hospital,귀,ear,0,0,0,0,,,귀가 아파요.,My ear hurts.,
+Hospital,코,nose,0,0,0,0,,,코가 막혔어요.,My nose is blocked.,
+Hospital,다리,leg,0,0,0,0,,,축구를 해서 다리가 아파요.,My leg hurts because I played soccer.,
+Hospital,허리,waist / lower back,0,0,0,0,,,허리가 아프니까 무거운 것을 들지 마세요.,"Your back hurts, so don't lift heavy things.",
+Hospital,아프다,to hurt / be sick,0,0,0,0,,,어디가 아파요?,Where does it hurt?,
+Hospital,감기,cold,0,0,0,0,,,감기에 걸렸어요.,I caught a cold.,感氣
+Hospital,기침,cough,0,0,0,0,,,기침을 많이 해요.,I cough a lot.,
+Hospital,열,fever,0,0,0,0,,,열이 나요.,I have a fever.,熱
+Hospital,약을 먹다,to take medicine,0,0,0,0,,,밥을 먹고 약을 먹으세요.,Take the medicine after eating.,藥을 먹다
+Hospital,쉬다,to rest,0,0,0,0,,,아프니까 집에서 쉬세요.,"You're sick, so rest at home.",
+Hospital,운동하다,to exercise,0,0,0,0,,,열이 있으니까 운동하지 마세요.,"You have a fever, so don't exercise.",運動하다
+Hospital,건강,health,0,0,0,0,,,건강이 제일 중요해요.,Health is the most important thing.,健康
+Hospital,증상,symptom,0,0,0,0,,,증상이 어때요?,What are your symptoms?,症狀
+Hospital,금지하다,to prohibit,0,0,0,0,,,의사가 술을 금지했어요.,The doctor prohibited alcohol.,禁止하다
+Hospital,약국,pharmacy,0,0,0,0,,,약국에서 약을 샀어요.,I bought medicine at the pharmacy.,藥局
+Hospital,치과,dentist,0,0,0,0,,,이가 아파서 치과에 가요.,"My tooth hurts, so I'm going to the dentist.",齒科
+Hospital,이,tooth,0,0,0,0,,,이가 아파요.,My tooth hurts.,
+Hospital,콧물,runny nose,0,0,0,0,,,콧물이 나요.,I have a runny nose.,
+Hospital,열이 나다,to have a fever,0,0,0,0,,,열이 나서 학교에 못 갔어요.,"I had a fever, so I couldn't go to school.",熱이 나다
+Hospital,기침을 하다,to cough,0,0,0,0,,,밤에 기침을 많이 해요.,I cough a lot at night.,
+Hospital,배탈이 나다,to have an upset stomach,0,0,0,0,,,배탈이 나서 밥을 못 먹어요.,"I have an upset stomach, so I can't eat.",
+Hospital,다치다,to get hurt,0,0,0,0,,,축구를 하다가 다리를 다쳤어요.,I hurt my leg playing soccer.,
+Hospital,주사를 맞다,to get a shot,0,0,0,0,,,병원에서 주사를 맞았어요.,I got a shot at the hospital.,注射를 맞다
+Hospital,푹,deeply / well (rest),0,0,0,0,,,오늘은 푹 쉬세요.,Rest well today.,
+Hospital,따뜻하다,to be warm,0,0,0,0,,,따뜻한 물을 마시세요.,Drink warm water.,
+Hospital,차갑다,to be cold (to touch),0,0,0,0,,,차가운 음식을 먹지 마세요.,Don't eat cold food.,
+Hospital,하루에,per day,0,0,0,0,,,하루에 세 번 약을 드세요.,Take the medicine three times a day.,
+Hospital,식후,after meals,0,0,0,0,,,약은 식후 삼십 분에 드세요.,Take the medicine 30 minutes after meals.,食後
